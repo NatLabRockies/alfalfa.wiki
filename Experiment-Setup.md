@@ -1,3 +1,9 @@
+## Important Caveats: 
+1.	While Alfalfa enables simulations to be interacted with during runtime, it does not specifically coordinate co-simulation (i.e. ensuring models are time coordinated, that inputs/outputs are coordinated, etc.).
+2.	Alfalfa is designed to step through model time at 1-minute intervals for EnergyPlus models, however, the way that the simulation steps through real time varies and is discussed below.  It is mainly designed to step through a model in three different ways.
+3.	Alfalfa uses a start and ending datetime to drive the simulation.  For EnergyPlus, these get written into the IDF file before run.  If none are specified, they will default to January 1st, 00:00:00 and December 31st, 23:59:00.
+4. While the goal of Alfalfa is to convert model objects into Haystack entities, this does not get done for all things.
+
 ## Guidance on Choosing a Simulation Engine
 
 *As of 2/2021, Alfalfa supports upload of osw, fmu, or zip (a zipped-up version of the OpenStudio workflow directory structure) files.*
