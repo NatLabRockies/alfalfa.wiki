@@ -1,6 +1,7 @@
 ### Getting Started
 
-### Experiments
+### Use Cases
+[Running Experiments](https://github.com/NREL/alfalfa/wiki/Running-Experiments)
 
 ### Deployment
 [Kubernetes](https://github.com/NREL/alfalfa/wiki/Deploy-with-Kubernetes)
