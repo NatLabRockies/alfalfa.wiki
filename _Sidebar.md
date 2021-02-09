@@ -1,5 +1,6 @@
 ### Getting Started
 
+
 ### Use Cases
 [Running Experiments](https://github.com/NREL/alfalfa/wiki/Running-Experiments)
 
@@ -14,3 +15,6 @@
 [Local Development and Testing](https://github.com/NREL/alfalfa/wiki/Local-Development-and-Testing)
 
 [Roadmap](https://github.com/NREL/alfalfa/wiki/Local-Development-and-Testing)
+
+### Resources
+[Related Publications](https://github.com/NREL/alfalfa/wiki/Related-Publications)
