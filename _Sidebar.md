@@ -4,6 +4,12 @@
 
 ### Deployment
 [Kubernetes](https://github.com/NREL/alfalfa/wiki/Deploy-with-Kubernetes)
+
 [Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deploy-with-Docker-Swarm)
 ### Internals
 [Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
+
+### Contributors
+[Local Development and Testing](https://github.com/NREL/alfalfa/wiki/Local-Development-and-Testing)
+
+[Roadmap](https://github.com/NREL/alfalfa/wiki/Local-Development-and-Testing)
