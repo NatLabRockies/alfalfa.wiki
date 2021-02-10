@@ -1,4 +1,12 @@
-Alfalfa is a web application designed to provide standardized IO access to Building Energy Models (BEMs) as they run for a variety of applications that require modeled buildings to be controlled.
+## What is Alfalfa?
 
-- *modular*: Read/write interfaces for interacting with models are decoupled from modeling engine.  Thus, the specific modeling approach can be swapped out without updating downstream applications.
-- *scalable*: Scale the number of workers to run many simulations in parallel.
+Alfalfa is an open source web application forged in the melting pot of Building Energy Modeling (BEM), Building Controls, and Software Engineering domain expertise.​ Alfalfa transforms a Building Energy Model (BEM) into a virtual building by providing industry standard building control interfaces for interacting with models as they run.​  From a software engineering perspective, Alfalfa leverages widely adopted open source products and is architected according to best practices for a robust, modular, and scalable architecture.
+
+## Why use Alfalfa?
+
+### Consolidation: 
+Alfalfa handles all the details for running energy models with a variety of engines, including IO to the running model.  These implementation details are obscure, time consuming, and error prone when tackled on a project-by-project basis. ​Similarly, Alfalfa handles the details of implementing industry standard control interfaces.  The modular architecture allows you to pick and choose the right engine and interface for your application.  Need something new? Consider contributing to the project instead of re-inventing to stand something up end-to-end for your application.
+
+### Abstraction: 
+For project workflows that leverage Alfalfa, the entire model, including modeling engine, can be swapped out without affecting other components in the workflow. 
+
