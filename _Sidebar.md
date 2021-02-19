@@ -8,7 +8,9 @@
 [Kubernetes](https://github.com/NREL/alfalfa/wiki/Deploy-with-Kubernetes)
 
 [Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deploy-with-Docker-Swarm)
+
 [Deploy with Historian](https://github.com/NREL/alfalfa/wiki/Historian)
+
 ### Internals
 [Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
 
