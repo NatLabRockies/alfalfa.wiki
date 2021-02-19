@@ -11,8 +11,8 @@
 ### Internals
 [Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
 
-### Contributors
-[Local Development and Testing](https://github.com/NREL/alfalfa/wiki/Local-Development-and-Testing)
+### Development
+[Running Testing](https://github.com/NREL/alfalfa/wiki/Running-Tests)
 
 [Roadmap](https://github.com/NREL/alfalfa/wiki/Local-Development-and-Testing)
 
