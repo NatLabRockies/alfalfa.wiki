@@ -12,7 +12,7 @@
 [Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
 
 ### Development
-[Running Testing](https://github.com/NREL/alfalfa/wiki/Running-Tests)
+[Running Tests](https://github.com/NREL/alfalfa/wiki/Running-Tests)
 
 [Roadmap](https://github.com/NREL/alfalfa/wiki/Local-Development-and-Testing)
 
