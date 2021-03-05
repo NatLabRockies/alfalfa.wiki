@@ -15,7 +15,8 @@ Alfalfa includes optional Historian functionality, which is enabled by setting t
 
 ### Notes
 1. Note that in images published to [DockerHub](https://hub.docker.com/repository/docker/nrel/alfalfa-grafana), the datasource has been provisioned to connect to InfluxDB using the username and password in the repo's .env file.  If you have updated these (as you should) for your deployment, you will also need to manually update them via the Grafana UI, which can be accessed at `<grafana-host>/datasources/edit/1/`
-1. All recorded data points use UTC, which is also the default for chart display.  This means that plot filters like "past 6 hours" are relative to current UTC time.
+1. Model time is always treated as UTC, which is also the default for chart display.  This means that plot filters like "past 6 hours" are relative to current UTC time.  
+1. The Historian only considers model time and has no concept of the real-world time as simulations run.  All plots are of model time.
 
 
 # Deploy with docker-compose
