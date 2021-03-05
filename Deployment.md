@@ -19,6 +19,7 @@ Alfalfa includes optional Historian functionality, which is enabled by setting t
 1. The Historian only considers model time and has no concept of the real-world time as simulations run.  All plots are of model time.
 
 
+
 # Deploy with docker-compose
 This assumes that you have installed Docker and docker-compose and are in the root of this repo.  
 1. update [.env](https://github.com/NREL/alfalfa/blob/develop/.env) file: replace any credentials with real values and modify `VERSION_TAG` if appropriate to a tag available on DockerHub. To build the containers yourself, docker the `pull` command and append `--build` to the `up` commands below.
@@ -28,6 +29,7 @@ This assumes that you have installed Docker and docker-compose and are in the ro
 1. Visit the minio (file upload) server at http://localhost:9000
 1. Visit the historian (if applicable) at http://localhost:3000.  
 1. Clean up with `docker-compose down` or `docker-compose -f docker-compose.yml -f docker-compose-historian.yml down`
+1. FMU time is weird and starts at epoch 0, which translates to start time `1970-01-01 00:00:00` in the Grafana time range selection tool.
 
 # Deploy with Docker Swarm
 TODO
