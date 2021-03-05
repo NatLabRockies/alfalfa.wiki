@@ -21,8 +21,8 @@ Alfalfa includes optional Historian functionality, which is enabled by setting t
 # Deploy with docker-compose
 This assumes that you have installed Docker and docker-compose and are in the root of this repo.  
 1. update [.env](https://github.com/NREL/alfalfa/blob/develop/.env) file: replace any credentials with real values and modify `VERSION_TAG` if appropriate to a tag available on DockerHub. To build the containers yourself, append `--build` to the `up` commands below.
-1. Without Historian: `docker-compose up`
-1. With Historian: `export HISTORIAN_ENABLE=true && docker-compose -f docker-compose.yml -f docker-compose-historian.yml up -d`
+1. Without Historian: `docker-compose pull && docker-compose up -d`
+1. With Historian: `export HISTORIAN_ENABLE=true && docker-compose -f docker-compose.yml -f docker-compose-historian.yml pull && docker-compose -f docker-compose.yml -f docker-compose-historian.yml up -d`
 1. Visit the web server at http://localhost
 1. Visit the minio (file upload) server at http://localhost:9000
 1. Visit the historian (if applicable) at http://localhost:3000.  
