@@ -4,7 +4,7 @@ Alfalfa is a containerized application that can be deployed via docker-compose, 
 
 ### Caveats
 1. All deployment instructions here use environment variables that are committed to the repo. These are set to allow local deployments to work seamlessly out of the box, but **it is your responsibility to update any sensitive variables (ie credentials) before deploying.**
-1. As configured in these examples, none of the deployed filesystems are persistent.  This means that restarting any container will reset its state, including related databases and uploaded files.  
+1. As configured in these examples, none of the deployed filesystems are persisted.  This means that restarting any container will reset its state, including related databases and uploaded files.  
 1. Unlike your average web application, Alfalfa is heavily dependent on in-memory state.  Underlying building models must run in memory.  This means that deployments are not resilient to worker restarts; **if a worker is restarted while a model is running, that model state will be lost.**
 
 # Historian
