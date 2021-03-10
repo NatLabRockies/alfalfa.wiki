@@ -35,5 +35,12 @@ This assumes that you have installed Docker and docker-compose and are in the ro
 TODO
 
 # Deploy with Kubernetes
-TODO
-
+Sample yaml files for Kubernetes deployments with and without historian are included in the `deploy` directory of this repo.  Ingress is not included.
+## Ingress:
+1. Web workload on port 80
+1. Minio workload on port 9000 
+1. If historian enabled, Grafana container on port 3000
+## Env var updates
+In addition to updating usernames and passwords as appropriate, if you are accessing your stack via ingress you will need the following update to env variables for the web container:
+1. S3_URL should point to the configured host for minio.
+1. S3_URL_EXTERNAL can be removed.
