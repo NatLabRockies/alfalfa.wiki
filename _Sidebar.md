@@ -8,7 +8,9 @@
 
 ### Model Setup
 [OpenStudio](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup)
+
 [Spawn of EnergyPlus](https://github.com/NREL/alfalfa/wiki/Spawn-Model-Setup)
+
 [Modelica](https://github.com/NREL/alfalfa/wiki/Modelica-Model-Setup)
 
 
