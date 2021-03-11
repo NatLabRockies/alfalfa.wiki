@@ -21,5 +21,3 @@
 
 [Roadmap](https://github.com/NREL/alfalfa/wiki/Local-Development-and-Testing)
 
-### Resources
-[Related Publications](https://github.com/NREL/alfalfa/wiki/Related-Publications)
