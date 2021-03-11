@@ -1,6 +1,8 @@
 ### Getting Started
 [Deployment](https://github.com/NREL/alfalfa/wiki/Deployment)
 
+[Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
+
 [Project Haystack](https://github.com/NREL/alfalfa/wiki/Project-Haystack-Conformance)
 
 ### Use Cases
@@ -13,9 +15,6 @@
 
 [Modelica](https://github.com/NREL/alfalfa/wiki/Modelica-Model-Setup)
 
-
-### Internals
-[Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
 
 ### Development
 [Running Tests](https://github.com/NREL/alfalfa/wiki/Running-Tests)
