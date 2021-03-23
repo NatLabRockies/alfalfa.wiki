@@ -5,7 +5,7 @@ By default, Alfalfa is configured to conform to [Project Haystack](https://proje
 Alfalfa implements the [Project Haystack REST API](https://project-haystack.org/doc/Rest) endpoints for reading and writing data from building energy models as they run.   This enables Haystack-enabled controllers to run seamlessly against a fully virtual building.
 
 ## OpenStudio Objects into Haystack Points
-Alfalfa enables automated generation of Project Haystack metadata for OpenStudio [haystack-measure](../worker/workflow/measures/haystack/measure.rb), when run after creating a typical OpenStudio model (via Create DOE Prototype), will generate the following:
+Alfalfa enables automated generation of Project Haystack metadata for OpenStudio [haystack-measure](https://github.com/NREL/alfalfa/blob/develop/alfalfa_worker/workflow/openstudio-alfalfa-gem/lib/measures/haystack/measure.rb), when run after creating a typical OpenStudio model (via Create DOE Prototype), will generate the following:
 - model.getBuilding -> 'site' entity
 - model.weatherFile.get -> 'weather' entity
 - airloop = model.getAirLoopHVACs -> 'ahu' entity
