@@ -25,16 +25,16 @@ Alfalfa includes optional Historian functionality, which is enabled by setting t
 This assumes that you have installed Docker and docker-compose and are in the root of this repo.  
 1. update [.env](https://github.com/NREL/alfalfa/blob/develop/.env) file: replace any credentials with real values and modify `VERSION_TAG` if appropriate to a tag available on DockerHub. To build the containers yourself, docker the `pull` command and append `--build` to the `up` commands below.
 1. Without Historian: `docker-compose pull && docker-compose up -d`
-1. With Historian: `HISTORIAN_ENABLE=true && docker-compose -f docker-compose.yml -f docker-compose-historian.yml pull && docker-compose -f docker-compose.yml -f docker-compose-historian.yml up -d`
+1. With Historian: `HISTORIAN_ENABLE=true && docker-compose -f docker-compose.yml -f docker-compose.historian.yml pull && docker-compose -f docker-compose.yml -f docker-compose.historian.yml up -d`
 1. Visit the web server at http://localhost
 1. Visit the minio (file upload) server at http://localhost:9000
 1. Visit the historian (if applicable) at http://localhost:3000 
-1. Clean up with `docker-compose down` or `docker-compose -f docker-compose.yml -f docker-compose-historian.yml down`
+1. Clean up with `docker-compose down` or `docker-compose -f docker-compose.yml -f docker-compose.historian.yml down`
 
 # Deploy with Docker Swarm
 1. Swarm deployments don't load .env, so do that explicitly: `export $(cat .env | xargs)`
 1. Without Historian: `docker stack deploy -c docker-compose.yml alfalfa`
-1. With Historian: `HISTORIAN_ENABLE=true && docker stack deploy -c docker-compose.yml -c docker-compose-historian.yml alfalfa`
+1. With Historian: `HISTORIAN_ENABLE=true && docker stack deploy -c docker-compose.yml -c docker-compose.historian.yml alfalfa`
 1. Visit the web server at http://localhost
 1. Visit the minio (file upload) server at http://localhost:9000
 1. Visit the historian (if applicable) at http://localhost:3000
