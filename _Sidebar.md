@@ -19,5 +19,7 @@
 ### Development
 [Running Tests](https://github.com/NREL/alfalfa/wiki/Running-Tests)
 
+[Release Instructions](https://github.com/NREL/alfalfa/wiki/Release-Instructions)
+
 [Roadmap](https://github.com/NREL/alfalfa/wiki/Roadmap)
 
