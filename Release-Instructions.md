@@ -5,6 +5,8 @@
 - Commit changes
 - After tests pass, merge to develop, then create a PR against `main`
 - After the `main` tests pass, then merge the PR. This will automatically be released to Docker Hub under the following images. It is recommended to verify that these images are updated (which can take up to an hour).
-  - ABC
+  - [Alfalfa Web](https://hub.docker.com/repository/docker/nrel/alfalfa-web)
+  - [Alfalfa Worker](https://hub.docker.com/repository/docker/nrel/alfalfa-worker)
+  - [Alfalfa Grafana](https://hub.docker.com/repository/docker/nrel/alfalfa-grafana)
 - Go back to GitHub and release Alfalfa with the `Generated Release Notes`
 - Celebrate!
