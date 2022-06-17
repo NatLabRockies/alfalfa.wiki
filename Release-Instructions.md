@@ -8,5 +8,5 @@
   - [Alfalfa Web](https://hub.docker.com/repository/docker/nrel/alfalfa-web)
   - [Alfalfa Worker](https://hub.docker.com/repository/docker/nrel/alfalfa-worker)
   - [Alfalfa Grafana](https://hub.docker.com/repository/docker/nrel/alfalfa-grafana)
-- Go back to GitHub and release Alfalfa with the `Generated Release Notes`
+- Go back to GitHub and release Alfalfa with the "Generated Release Notes" button.
 - Celebrate!
