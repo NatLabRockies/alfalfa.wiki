@@ -156,7 +156,7 @@ An example of the OSW is also provided below, with the steps being the measure d
       "measure_dir_name": "alfalfa_measure",
       "name": "Alfalfa Measure",
       "description": "Add variable(s) for Alfalfa",
-      "modeler_description": "Add EMS global variable(s) required ffor Alfalfa"
+      "modeler_description": "Add EMS global variable(s) required for Alfalfa"
     }
   ]
 }
