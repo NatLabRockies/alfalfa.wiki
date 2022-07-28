@@ -1,12 +1,10 @@
-# OpenStudio Models
-
-## Introduction
+# Introduction
 To use OpenStudio models with Alfalfa, it must be within an [OpenStudio Workflow](https://nrel.github.io/OpenStudio-user-documentation/reference/command_line_interface/#osw-structure) (OSW). If a user just has an OpenStudio Model (OSM), this section will show how a simple OSW can be created that utilizes the user's OSM and one OpenStudio measure (described in detail here) for Alfalfa. If a user already has an OSW, they can integrate the measure described in detail here into their existing workflow.
 
-## Measure Background
+# Measure Background
 This measure modifies an OpenStudio model by creating readable and writeable points in that OpenStudio Model so that Alfalfa can create its `ExternalInterface` objects.  This DOES NOT define how the appropriate tags should be applied to 'type' something. That is TODO.
 
-### Readable Points (Alfalfa Output)
+## Readable Points (Alfalfa Output)
 The following steps should be taken in the OpenStudio model in order to expose readable points from simulation to Alfalfa to acquire `ExternalInterface` objects needed for co-simulation, as well as Project Haystack points with tags associated with the readable points:
 1.	Create an `Output:Variable` object for the simulation point whose value you wish to read
 1.	Set the `Output:Variable` object attributes including name, reporting frequency, and key value as required
@@ -29,7 +27,7 @@ def create_output(model, var, key, name, freq)
 end
 ```
 
-### Writeable Points (Alfalfa Input)
+## Writeable Points (Alfalfa Input)
 The following steps should be taken in the OpenStudio model in order to expose writeable points in simulation to Alfalfa in order to acquire `ExternalInterface` objects needed for co-simulation, as well as Project Haystack points and tags associated with the writeable points.
 1. Create two (2) `EnergyManagementSystem:GlobalVariable` objects for the simulation actuator point you wish to expose
 1. Set the name of the first object (e.g. `Fan_Mass_Flow`)
@@ -103,7 +101,7 @@ ENDIF,
 ```
 Where 1 is True and 0 is False.
 
-### Putting It All Together
+## Putting It All Together
 The run method of the measure would then be something like:
 ```ruby
 def run(model, runner, user_arguments)
@@ -132,7 +130,7 @@ def run(model, runner, user_arguments)
 end
 ```
 
-## Setting up an OSW
+# Setting up an OSW
 Alfalfa's OpenStudio support is exclusively through an [OpenStudio Workflow](https://nrel.github.io/OpenStudio-user-documentation/reference/command_line_interface/#osw-structure) (OSW). An OSW can be designed using the OpenStudio application or by correctly defining a directory structure with the necessary components. For those familiar with creating workflows, this is the standard directory structure. It generally takes the form:
 - path/to/my_model.osm
 - path/to/my_model/workflow.osw
@@ -163,7 +161,7 @@ An example of the OSW is also provided below, with the steps being the measure d
 ```
 For existing workflows, simply add the measure described above to your measures directory and the step to your OSW (preferably as one of the first measures in the workflow).
 
-## Uploading to Alfalfa
+# Uploading to Alfalfa
 Once the workflow has been setup, the model and its associated files simply need to be zipped together. To do this, select the following:
 1. The measure directory containing the measure(s)
  - the measure described above if the user only has an OpenStudio model
