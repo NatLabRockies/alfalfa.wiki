@@ -1,5 +1,5 @@
 # Introduction
-Electric vehicles (EVs) can be modeled within an OpenStudio Workflow (OSW) in Alfalfa. Using OSWs with Alfalfa is described in detail [here](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup). Since using an OpenStudio model already requires a workflow, adding electric vehicle modeling means inserting a measure into the workflow that encapsulated the electric vehicle model.
+Electric vehicles (EVs) can be modeled within an OpenStudio Workflow (OSW) in Alfalfa. Using OSWs with Alfalfa is described in detail [here](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup). Since using an OpenStudio model already requires a workflow, adding electric vehicle modeling means inserting a measure into the workflow that encapsulates the electric vehicle model.
 
 # Python Electric Vehicle Model
 The electric vehicle model [repository](https://github.com/NREL/evse_model) includes two Python classes:
