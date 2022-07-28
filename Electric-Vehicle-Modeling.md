@@ -148,7 +148,7 @@ The python script above reads a CSV file that defines each charging event. An ex
 | Thursday | 5100 | 6229 | 0.48 | 45 | BEV |
 | Friday | 6925 | 7851 | 0.15 | 45 | BEV |
 | Saturday | 8360 | 8870 | 0.53 | 45 | BEV |
-| Sunday | 9595 | 10153 | 0.6 | 45 | BEV |
+| Sunday | 9595 | 10153 | 0.60 | 45 | BEV |
 
 The arrival and departure times are in minutes of the week.
 
