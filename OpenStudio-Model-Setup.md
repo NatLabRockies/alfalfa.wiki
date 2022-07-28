@@ -13,7 +13,7 @@ The following steps should be taken in the OpenStudio model in order to expose r
 1.	Set the `exportToBCVTB` method to true
 
 A ruby measure method for this is as follows:
-```
+```ruby
 def create_output(model, var, key, name, freq)
 
   # create reporting output variable
@@ -37,7 +37,7 @@ The following steps should be taken in the OpenStudio model in order to expose w
 1. Set `exportToBCVTB` method to true for both
 
 A ruby measure method for this is as follows:
-```
+```ruby
 def create_input(model, name, freq)
 
   # create global variable
@@ -105,7 +105,7 @@ Where 1 is True and 0 is False.
 
 ### Putting It All Together
 The run method of the measure would then be something like:
-```
+```ruby
 def run(model, runner, user_arguments)
 
   # call the parent class method
@@ -140,7 +140,7 @@ Alfalfa's OpenStudio support is exclusively through an [OpenStudio Workflow](htt
 - path/to/my_model/files/desired_weather_file.epw
 
 An example of the OSW is also provided below, with the steps being the measure described above:
-```
+```json
 {
   "seed_file" : "myModel.osm",
   "weather_file": "USA_CO_Denver.Intl.AP.725650_TMY3.epw",
