@@ -153,7 +153,13 @@ The python script above reads a CSV file that defines each charging event. An ex
 The arrival and departure times are in minutes of the week.
 
 # OpenStudio Measure Example
-An OpenStudio (EnergyPlus) measure to utilize this Python script would be:
+The user will want to create a directory named `resources` at the same level as their `measure.rb` file. Inside that directory, the user will want to add:
+- The [electric vehicle](https://github.com/NREL/evse_model/blob/main/ElectricVehicles.py) class
+- The [electric vehicle supply equipment](https://github.com/NREL/evse_model/blob/main/evse_class.py) class
+- The EnergyPlus python script above
+- The electric vehicle parameter file above, in a comma-separated format
+
+The OpenStudio (EnergyPlus) measure to would be:
 ```ruby
 # start the measure
 class PythonEV < OpenStudio::Ruleset::WorkspaceUserScript
@@ -268,13 +274,6 @@ class PythonEV < OpenStudio::Ruleset::WorkspaceUserScript
     n.setString(4, '')
     ws.addObject(n)
 
-    # add EVSE output variable
-    n = OpenStudio::IdfObject.new('Output_Variable'.to_IddObjectType)
-    n.setString(0, 'EVSE')
-    n.setString(1, 'Exterior Equipment Fuel Rate')
-    n.setString(2, 'Timestep')
-    ws.addObject(n)
-
   end
 
 end
@@ -282,6 +281,7 @@ end
 # register the measure to be used by the application
 PythonEV.new.registerWithApplication
 ```
+
 # Modifying Your OpenStudio Workflow
 Finally, insert this into your OSW:
 ```json
