@@ -1,16 +1,14 @@
-# Electric Vehicle Modeling
-
-## Introduction
+# Introduction
 Electric vehicles (EVs) can be modeled within an OpenStudio Workflow (OSW) in Alfalfa. Using OSWs with Alfalfa is described in detail [here](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup). Since using an OpenStudio model already requires a workflow, adding electric vehicle modeling means inserting a measure into the workflow that encapsulated the electric vehicle model.
 
-## Python Electric Vehicle Model
+# Python Electric Vehicle Model
 The electric vehicle model [repository](https://github.com/NREL/evse_model) includes two Python classes:
 - [One](https://github.com/NREL/evse_model/blob/main/ElectricVehicles.py) that models the charging and discharging behavior of an electric vehicle (EV)
 - [One](https://github.com/NREL/evse_model/blob/main/evse_class.py) that emulates an electric vehicle supply equipment (EVSE) or the charging port
 
 These classes can be instantiated with required parameter values to generate multiple EV and EVSE agents that can interact with each other through built-in methods.
 
-## EnergyPlus Python Script Example
+# EnergyPlus Python Script Example
 To interact with the Python EV model above, a, EnergyPlus-specific python script is needed. An example is shown below.
 ```python
 from pyenergyplus.plugin import EnergyPlusPlugin
@@ -139,7 +137,7 @@ class EVSE(EnergyPlusPlugin):
         return 0
 ```
 
-## EV Parameter File Example
+# EV Parameter File Example
 The python script above reads a CSV file that defines each charging event. An example CSV file would be:
 
 | arrival_day_of_week | arrival_time | departure_time | initial_soc | batterycapacity_kWh | vehicle_type |
@@ -154,7 +152,7 @@ The python script above reads a CSV file that defines each charging event. An ex
 
 The arrival and departure times are in minutes of the week.
 
-## OpenStudio Measure Example
+# OpenStudio Measure Example
 An OpenStudio (EnergyPlus) measure to utilize this Python script would be:
 ```ruby
 # start the measure
@@ -284,7 +282,7 @@ end
 # register the measure to be used by the application
 PythonEV.new.registerWithApplication
 ```
-## Modifying Your OpenStudio Workflow
+# Modifying Your OpenStudio Workflow
 Finally, insert this into your OSW:
 ```json
 {
