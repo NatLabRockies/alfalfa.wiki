@@ -9,7 +9,7 @@ The electric vehicle model [repository](https://github.com/NREL/evse_model) incl
 These classes can be instantiated with required parameter values to generate multiple EV and EVSE agents that can interact with each other through built-in methods.
 
 # EnergyPlus Python Script Example
-To interact with the Python EV model above, a, EnergyPlus-specific python script is needed. An example is shown below.
+To interact with the Python EV model above, an EnergyPlus-specific python script is needed. An example is shown below.
 ```python
 from pyenergyplus.plugin import EnergyPlusPlugin
 from ElectricVehicles import ElectricVehicles
