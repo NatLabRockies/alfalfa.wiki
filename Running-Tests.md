@@ -12,7 +12,12 @@ There are three stages of tests: unit tests, docker-based simulation tests, and 
 
 ### Docker-based Simulation Tests
 
-1. Run docker dev stack locally (in detached mode): `docker-compose -f docker-compose.yml -f docker-compose.dev.yml up --build -d`
+1. Run docker dev stack locally (in detached mode)
+
+  ```bash
+  docker-compose -f docker-compose.yml -f docker-compose.dev.yml up --build -d
+  ```
+
 1. Call Modelica tests: `docker exec alfalfa_worker bash -c "cd /alfalfa && pytest -m docker tests/jobs/modelica"`
 1. Call OpenStudio tests: docker exec alfalfa_worker bash -c "cd /alfalfa && pytest -m docker tests/jobs/openstudio"
 1. Clean up stack: `docker-compose down`
