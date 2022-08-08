@@ -101,6 +101,18 @@ ENDIF,
 ```
 Where 1 is True and 0 is False.
 
+## Using Python Measures with Alfalfa
+If your model includes python measures which have package dependencies you need to tell alfalfa what the dependencies are so that it can install them for your project. To do this you just need to create a [python requirements file](https://pip.pypa.io/en/stable/reference/requirements-file-format/) called `requirements.txt`
+
+
+Contents of an example requirements.txt (most basic is just the names of each of your packages). 
+```
+sklearn
+pysindy
+CoolProp
+```
+Note: you may be running a different version of python from alfalfa so specifying exact versions of packages may not work properly.
+
 ## Putting It All Together
 The run method of the measure would then be something like:
 ```ruby
