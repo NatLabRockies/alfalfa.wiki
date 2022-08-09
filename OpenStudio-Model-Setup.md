@@ -368,8 +368,8 @@ Then verify that the model behaved as desired, typically by confirming with a se
 # Uploading to Alfalfa
 Once the workflow has been setup, the model and its associated files simply need to be zipped together. To do this, select the following:
 1. The measure directory containing the measure(s)
- - the measure described above if the user only has an OpenStudio model
- - all the measures (including the measure described above) if the user already has an OpenStudio workflow
+    - the measure described above if the user only has an OpenStudio model
+    - all the measures (including the measure described above) if the user already has an OpenStudio workflow
 1. The weather directory containing the weather file
 1. The OpenStudio model (.osm)
 1. The OpenStudio workflow (.osw)
