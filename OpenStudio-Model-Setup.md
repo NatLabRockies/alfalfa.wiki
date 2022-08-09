@@ -361,7 +361,7 @@ end
 ```
 Set `<VALUE1>` and `<VALUE2>` as desired and run the OSW locally, typically with a command like:
 ```bash
-/path/to/openstudio_binary run -w /path/to/my.osw
+/path/to/openstudio_binary run --workflow /path/to/my.osw
 ```
 Then verify that the model behaved as desired, typically by confirming with a set of timeseries EnergyPlus `Output:Variable` objects from the EnergyPlus variable dictionary (eplusout.rdd). Once local testing is complete, make sure to remove this temporary code from the `run` method otherwise collisions with Alfalfa may occur.
 
