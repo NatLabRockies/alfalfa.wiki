@@ -8,6 +8,8 @@
 ### Use Cases
 [Running Experiments](https://github.com/NREL/alfalfa/wiki/Running-Experiments)
 
+[OpenStudio Measures](https://github.com/NREL/alfalfa/wiki/OpenStudio-Measures)
+
 [Electric Vehicle Modeling](https://github.com/NREL/alfalfa/wiki/Electric-Vehicle-Modeling)
 
 ### Model Setup
