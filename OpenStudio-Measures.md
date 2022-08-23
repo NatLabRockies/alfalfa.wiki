@@ -10,4 +10,4 @@ The measures contain three main methods: collect relevant objects; create EMS ac
 In the collect relevant objects method, do loop is used to loop through EnergyPlus 
 space/space_type and get method is used to get schedules of all relevant equipment such as air conditioners and water heaters. 
 
-space_types.each do |space_type|
+`space_types.each do |space_type|`
