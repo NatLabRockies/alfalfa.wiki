@@ -4,3 +4,10 @@ The measures are designed to force equipment such as air conditioners, heat pump
 The demand-response signal is sent to the simulation from external programs which can be VTN/VEN devices. Two EnergyPlus EMS global variables are defined to allow the signal exchange: an Enable variable and an Enable Value variable. The Enable variable informs the EnergyPlus whether an overwrite happens or not. If an overwrite happens, the Enable Value variable will carry the value for EnergyPlus to use. If an overwrite does not happen, “null” will be used to inform EnergyPlus to simulate with existing settings.
 
 The latest measures are here: https://github.com/NREL/CCTwin-scripts/tree/esif-demo-01/bldg_models/esif-demo-01/measures
+
+**Measures:**
+The measures contain three main methods: collect relevant objects; create EMS actuators and sensors; create EMS program calling manager.
+In the collect relevant objects method, do loop is used to loop through EnergyPlus 
+space/space_type and get method is used to get schedules of all relevant equipment such as air conditioners and water heaters. 
+
+space_types.each do |space_type|
