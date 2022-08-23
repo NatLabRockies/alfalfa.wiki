@@ -90,10 +90,10 @@ setName sets the EMS program name, addLine appends new lines in the block. Do lo
 Figure 1-4 compare the EnergyPlus simulation results with and without applying the demand reduction measures.
 ![image](https://user-images.githubusercontent.com/89460432/186260588-efa366d4-a84d-4929-af46-8439f5e654b6.png)
 
-Figure 1: AC thermostat setback. Left, without the measure, room temperature peaks at 24.4C, right, with the measure, room temperature peaks at 25.4C
+Figure 1: AC thermostat setback. Left, without the measure, room temperature peaks at 24.4C, right, with the measure, room temperature peaks at 25.4C
 ![image](https://user-images.githubusercontent.com/89460432/186260625-4cd086db-15ab-4bbb-a0e6-42f39e6321a1.png)
 
-Figure 2: Water heater setpoint setback. Left, without the measure, water temperature peaks at 82.5C, right, with the measure, room temperature peaks at 80.5C
+Figure 2: Water heater setpoint setback. Left, without the measure, water temperature peaks at 82.5C, right, with the measure, room temperature peaks at 80.5C
 ![image](https://user-images.githubusercontent.com/89460432/186260718-ace59829-adf0-41dd-b266-36772feb6bca.png)
 
 Figure 3: Lighting setback. Left, without the measure, lighting equipment energy consumption peaks at 13,400W, right, with the measure, room temperature peaks at 11,800W
