@@ -10,7 +10,9 @@ The measures contain three main methods: collect relevant objects; create EMS ac
 In the collect relevant objects method, do loop is used to loop through EnergyPlus 
 space/space_type and get method is used to get schedules of all relevant equipment such as air conditioners and water heaters. 
 
-`space_types.each do |space_type|`
+```ruby
+space_types.each do |space_type|
+```
 
 In the shed_lights measure, model.getLights returns all instances related to lights in each space. Schedule.get further returns all schedules associated with each light object.
 
