@@ -11,3 +11,13 @@ In the collect relevant objects method, do loop is used to loop through EnergyPl
 space/space_type and get method is used to get schedules of all relevant equipment such as air conditioners and water heaters. 
 
 `space_types.each do |space_type|`
+
+In the shed_lights measure, model.getLights returns all instances related to lights in each space. Schedule.get further returns all schedules associated with each light object.
+
+`model.getLightss.each do |light|`
+      `light_sch = light.schedule.get`
+      `new_schedule = light_sch.clone(model)`
+      `new_schedule = new_schedule.to_Schedule.get`
+      `new_schedule.setName(light_sch.nameString() + '_clone')`
+      `light_schs << light_sch`
+`end`
