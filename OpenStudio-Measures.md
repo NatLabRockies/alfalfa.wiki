@@ -16,10 +16,20 @@ space_types.each do |space_type|
 
 In the shed_lights measure, model.getLights returns all instances related to lights in each space. Schedule.get further returns all schedules associated with each light object.
 
-`model.getLightss.each do |light|`
-      `light_sch = light.schedule.get`
-      `new_schedule = light_sch.clone(model)`
-      `new_schedule = new_schedule.to_Schedule.get`
-      `new_schedule.setName(light_sch.nameString() + '_clone')`
-      `light_schs << light_sch`
-`end`
+```ruby
+model.getLightss.each do |light|
+      light_sch = light.schedule.get
+      new_schedule = light_sch.clone(model)
+      new_schedule = new_schedule.to_Schedule.get
+      new_schedule.setName(light_sch.nameString() + '_clone')
+      light_schs << light_sch
+end
+```
+In the thermostat_adj measure, `model.getThermostatSetpointDualSetpoints` obtained all dual setpoint thermostat instances. Depending on heating and cooling equipment, `coolingSetpointTemperatureSchedule.get` returns cooling setpoint schedules of each thermostat; `heatingSetpointTemperatureSchedule.get` returns heating setpoint schedules of each thermostat.
+
+```ruby
+model.getThermostatSetpointDualSetpoints.each do |thermostat|
+        #clgPoint_schs << thermostat.coolingSetpointTemperatureSchedule.get
+        clgPoint_sch = thermostat.coolingSetpointTemperatureSchedule.get 
+        htgPoint_sch = thermostat.heatingSetpointTemperatureSchedule.get
+```
