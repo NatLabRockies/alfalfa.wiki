@@ -37,3 +37,14 @@ In the waterheater measure, `model.getWaterHeaterMixeds` returns all instances o
 ```ruby
 water_heaters = model.getWaterHeaterMixeds + model.getWaterHeaterStratifieds + model.getWaterHeaterHeatPumps + model.getWaterHeaterHeatPumpWrappedCondensers 
 ```
+```ruby
+temp_limit_sched = water_heater.setpointTemperatureSchedule.get.to_ScheduleRuleset.get
+temp_limit_sched = water_heater.compressorSetpointTemperatureSchedule.to_ScheduleRuleset.get
+temp_limit_sched = water_heater.heater1SetpointTemperatureSchedule.to_ScheduleRuleset.get
+temp_limit_sched = water_heater.heater2SetpointTemperatureSchedule
+```
+
+In the equipment_adj measure, `model.getSpaceTypes/model.getSpaces` returns all space types and space. Do loop is then used to loop through all electricEquipment associated with space/space type. schedule returns all schedules of the electric equipment.
+```ruby
+plug_objects =  space_type.electricEquipment
+```
