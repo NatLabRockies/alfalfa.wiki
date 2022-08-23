@@ -29,7 +29,11 @@ In the thermostat_adj measure, `model.getThermostatSetpointDualSetpoints` obtain
 
 ```ruby
 model.getThermostatSetpointDualSetpoints.each do |thermostat|
-        #clgPoint_schs << thermostat.coolingSetpointTemperatureSchedule.get
         clgPoint_sch = thermostat.coolingSetpointTemperatureSchedule.get 
         htgPoint_sch = thermostat.heatingSetpointTemperatureSchedule.get
+```
+In the waterheater measure, `model.getWaterHeaterMixeds` returns all instances of mixed type water heaters; `model.getWaterHeaterStratifieds` returns all instances of stratified type water heaters; `model.getWaterHeaterHeatPumps` returns all instances of heat pump water heater and `model.getWaterHeaterHeatPumpWrappedCondensers` get all instances of heat pump water heaters that have wrapped condensers. `setpointTemperatureSchedule` returns water heater’s setpoint schedule for mixed type water heater. `compressorSetpointTemperatureSchedule` returns compressor setpoint schedule of heat pump water heaters and heat pump water heater using wrapped condensers.
+`Heater1SetpointTemperatureSchedule` and `heater2SetpointTemperatureschedule` return upper and lower heater setpoint of stratified water heaters.
+```ruby
+water_heaters = model.getWaterHeaterMixeds + model.getWaterHeaterStratifieds + model.getWaterHeaterHeatPumps + model.getWaterHeaterHeatPumpWrappedCondensers 
 ```
