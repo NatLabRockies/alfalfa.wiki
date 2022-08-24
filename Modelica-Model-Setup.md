@@ -25,4 +25,8 @@ The OutputVariable block is used to display output variable from EnergyPlus. As 
 ![image](https://user-images.githubusercontent.com/89460432/186503025-8ad38452-9b46-48a7-af5c-9a53e51851ce.png)
 ![image](https://user-images.githubusercontent.com/89460432/186503166-7eb6a3d3-7de6-4801-963f-e701358c5083.png)
 
+**Actuator block:** 
+
+![image](https://user-images.githubusercontent.com/89460432/186504500-b65c7a01-a058-40ab-a49d-b87ff4a6f7b6.png)
+![image](https://user-images.githubusercontent.com/89460432/186504581-fcf4bb44-3a2a-48f7-a610-bf7f5d9b9aed.png)
 
