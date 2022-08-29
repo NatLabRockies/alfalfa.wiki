@@ -27,6 +27,7 @@ The OutputVariable block is used to display output variable from EnergyPlus. As 
 
 **Actuator block:** 
 
+The Actuator blocks works in a similar way as the EMS actuators in EnergyPlus. The block overwrites existing EnergyPlus schedules in the EnergyPlus based on users inputs, e.g., a user defined occupants schedule to replace the one defined originally in the idf file. There are four parameters: `variableName`, `componentType`, `controlType` and `unit`. The `componentType` and `controlType` are defined in the .edd file. The `unit` is selected from one of the entries in the dropdown.
 ![image](https://user-images.githubusercontent.com/89460432/186504500-b65c7a01-a058-40ab-a49d-b87ff4a6f7b6.png)
 ![image](https://user-images.githubusercontent.com/89460432/186504581-fcf4bb44-3a2a-48f7-a610-bf7f5d9b9aed.png)
 
