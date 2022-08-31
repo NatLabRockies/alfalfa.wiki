@@ -2,6 +2,8 @@
 
 Alfalfa is a containerized application that can be deployed via docker-compose, Docker Swarm, or Kubernetes. Experience deploying and troubleshooting [Docker](https://www.docker.com/) applications is a pre-requisite.  
 
+The [Alfalfa Helm Chart](https://github.com/NREL/alfalfa-helm) repo contains resources for deployment to Kubernetes.  This is the recommended pathway for production deployments.  Instructions below are for deployment with docker-compose and Docker Swarm and intended primarily for local development and testing.
+
 ### Caveats
 1. All deployment instructions here use environment variables that are committed to the repo. These are set to allow local deployments to work seamlessly out of the box, but **it is your responsibility to update any sensitive variables (ie credentials) before deploying.**
 1. As configured in these examples, none of the deployed filesystems are persisted.  This means that restarting any container will reset its state (think databases and uploaded files).  
@@ -39,14 +41,3 @@ This assumes that you have installed Docker and docker-compose and are in the ro
 1. Visit the minio (file upload) server at http://localhost:9000
 1. Visit the historian (if applicable) at http://localhost:3000
 1. Clean up: `docker stack rm alfalfa`
-
-# Deploy with Kubernetes
-Sample yaml files for Kubernetes deployments with and without historian are included in the `deploy` directory of this repo.  Ingress is not included.
-## Ingress:
-1. Web workload on port 80
-1. Minio workload on port 9000 
-1. If historian enabled, Grafana container on port 3000
-## Env var updates
-In addition to updating usernames and passwords as appropriate, if you are accessing your stack via ingress you will need the following update to env variables for the web container:
-1. S3_URL should point to the configured host for minio.
-1. S3_URL_EXTERNAL can be removed.
