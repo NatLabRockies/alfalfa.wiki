@@ -2,9 +2,9 @@
 Electric vehicles (EVs) can be modeled within an OpenStudio Workflow (OSW) in Alfalfa. Using OSWs with Alfalfa is described in detail [here](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup). Since using an OpenStudio model already requires a workflow, adding electric vehicle modeling means inserting a measure into the workflow that encapsulates the electric vehicle model.
 
 # Python Electric Vehicle Model
-The electric vehicle model [repository](https://github.com/NREL/evse_model) includes two Python classes:
-- [One](https://github.com/NREL/evse_model/blob/main/ElectricVehicles.py) that models the charging and discharging behavior of an electric vehicle (EV)
-- [One](https://github.com/NREL/evse_model/blob/main/evse_class.py) that emulates an electric vehicle supply equipment (EVSE) or the charging port
+The electric vehicle model [repository](https://github.com/NREL/PyChargeModel) includes two Python classes:
+- [One](https://github.com/NREL/PyChargeModel/blob/main/ElectricVehicles.py) that models the charging and discharging behavior of an electric vehicle (EV)
+- [One](https://github.com/NREL/PyChargeModel/blob/main/evse_class.py) that emulates an electric vehicle supply equipment (EVSE) or the charging port
 
 These classes can be instantiated with required parameter values to generate multiple EV and EVSE agents that can interact with each other through built-in methods.
 
@@ -154,8 +154,8 @@ The arrival and departure times are in minutes of the week.
 
 # OpenStudio Measure Example
 The user will want to create a directory named `resources` at the same level as their `measure.rb` file. Inside that directory, the user will want to add:
-- The [electric vehicle](https://github.com/NREL/evse_model/blob/main/ElectricVehicles.py) class
-- The [electric vehicle supply equipment](https://github.com/NREL/evse_model/blob/main/evse_class.py) class
+- The [electric vehicle](https://github.com/NREL/PyChargeModel/blob/main/ElectricVehicles.py) class
+- The [electric vehicle supply equipment](https://github.com/NREL/PyChargeModel/blob/main/evse_class.py) class
 - The EnergyPlus python script above
 - The electric vehicle parameter file above, in a comma-separated format
 
