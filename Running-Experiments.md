@@ -2,11 +2,11 @@
 1.	While Alfalfa enables simulations to be interacted with during runtime, it does not specifically coordinate co-simulation (i.e. ensuring models are time coordinated, that inputs/outputs are coordinated, etc.).
 2.	Alfalfa is designed to step through model time at 1-minute intervals for EnergyPlus models, however, the way that the simulation steps through real time varies and is discussed below.  It is mainly designed to step through a model in three different ways.
 3.	Alfalfa uses a start and ending datetime to drive the simulation.  For EnergyPlus, these get written into the IDF file before run.  If none are specified, they will default to January 1st, 00:00:00 and December 31st, 23:59:00.
-4. While the goal of Alfalfa is to convert model objects into Haystack entities, this does not get done for all things.
+4. While a goal of Alfalfa is to convert model objects into Haystack entities, this does not get done for all things.
 
 ## Guidance on Choosing a Simulation Engine
 
-*As of 2/2021, Alfalfa supports upload of osw, fmu, or zip (a zipped-up version of the OpenStudio workflow directory structure) files.*
+*As of 3/2023, Alfalfa supports upload of fmu, or zip (a zipped-up version of the OpenStudio workflow directory structure) files.*
 
 Users coming to Alfalfa likely have different backgrounds - some will come from a purely controls world, others from an energy modeling world using OpenStudio/EnergyPlus, and maybe others from the Modelica world.  There are distinct advantages and disadvantages to both from an Alfalfa perspective.
 
@@ -29,7 +29,7 @@ While the Modelica Buildings Library is currently being built up, there is signi
 3.	Upon reaching the time to advance, Alfalfa will look for any points from external sources, write these into the simulation, and advance the simulation one time step (1-minute in model time).
 4.	It then waits X time in real time before advancing through the next time step.
 5.	It will proceed until it has reached the specified end datetime or if it is specifically told to stop.
-6.	All external calls to advance the simulation are ignored.
+6.	If the simulation falls more than 2 timesteps behind it will throw an error and kill the simulation.
 
 ## Advance in real time
 1.	This scenario is similar to the timescale with the following caveats.
