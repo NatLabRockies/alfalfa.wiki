@@ -2,6 +2,9 @@
 - Getting Started
   - Getting an Alfalfa Instance
   - Running Your First Model
+
+***
+
 ### Tutorials
 - Uploading and running a model (Python)
 - Adding a point to a model (Openstudio)
