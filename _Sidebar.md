@@ -1,31 +1,69 @@
-### Getting Started
-[Deployment](https://github.com/NREL/alfalfa/wiki/Deployment)
+## [Alfalfa](https://github.com/NREL/alfalfa/wiki)
+- Getting Started
+  - Getting an Alfalfa Instance
+  - Running Your First Model
+### Tutorials
+- Uploading and running a model (Python)
+- Adding a point to a model (Openstudio)
+- Adding a point to a model (Modelica)
+***
 
-[Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
+### Guides
+- [Deploying Alfalfa](https://github.com/NREL/alfalfa/wiki/Deployment)
+   - [Deploying with docker-compose](https://github.com/NREL/alfalfa/wiki/Deployment#deploy-with-docker-compose)
+   - Deploying with kubernetes
+- [Running Experiments](https://github.com/NREL/alfalfa/wiki/Running-Experiments)
+  - [Choosing a Simulation Engine](https://github.com/NREL/alfalfa/wiki/Running-Experiments#guidance-on-choosing-a-simulation-engine)
+  - [Advancing a Simulation](https://github.com/NREL/alfalfa/wiki/Running-Experiments#stepping-through-simulations)
+  - [Alfalfa Control](https://github.com/NREL/alfalfa/wiki/Running-Experiments#alfalfa-control)
+  - [Designing Control Tests](https://github.com/NREL/alfalfa/wiki/Running-Experiments#designing-control-tests)
+- [OpenStudio Model Setup](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup)
+  - [Setting Up an OSW](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup#setting-up-an-osw)
+  - [Creating Readable Points](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup#readable-points-alfalfa-output)
+  - [Creating Writable Points](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup#writeable-points-alfalfa-input)
+  - [Using Python Measures](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup#using-python-measures-with-alfalfa)
+  - [Uploading to Alfalfa](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup#setting-up-an-osw)
 
-[Project Haystack](https://github.com/NREL/alfalfa/wiki/Project-Haystack-Conformance)
+- [Modelica Model Setup](https://github.com/NREL/alfalfa/wiki/Modelica-Model-Setup)
+- Debugging Models
+  - Energyplus Models
+  - Modelica Models
+- Using Aliases to Find Running Models
 
-### Use Cases
-[Running Experiments](https://github.com/NREL/alfalfa/wiki/Running-Experiments)
-
-[OpenStudio Measures](https://github.com/NREL/alfalfa/wiki/OpenStudio-Measures)
-
-[Electric Vehicle Modeling](https://github.com/NREL/alfalfa/wiki/Electric-Vehicle-Modeling)
-
-### Model Setup
-[OpenStudio](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup)
-> [Writable Points](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup#writeable-points-alfalfa-input)
-
-
-[Spawn of EnergyPlus](https://github.com/NREL/alfalfa/wiki/Spawn-Model-Setup)
-
-[Modelica](https://github.com/NREL/alfalfa/wiki/Modelica-Model-Setup)
-
+***
 
 ### Development
-[Running Tests](https://github.com/NREL/alfalfa/wiki/Running-Tests)
+- Setting up a Development Environment
+- Deploying Alfalfa for Development
+- [Running Tests](https://github.com/NREL/alfalfa/wiki/Running-Tests)
+- [Release Instructions](https://github.com/NREL/alfalfa/wiki/Release-Instructions)
 
-[Release Instructions](https://github.com/NREL/alfalfa/wiki/Release-Instructions)
+***
 
-[Roadmap](https://github.com/NREL/alfalfa/wiki/Roadmap)
+### [Related Repos](https://github.com/NREL/alfalfa/wiki/Related-Repos)
+- [Alfalfa Client](https://github.com/NREL/alfalfa-client)
+- [Alfalfa Notebooks](https://github.com/NREL/alfalfa-notebooks)
+- [Alfalfa BACnet Bridge](https://github.com/nrel/alfalfa-bacnet-bridge)
+
+***
+
+### Reference
+- [Glossary](https://github.com/NREL/alfalfa/wiki/Glossary)
+
+- [Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
+
+- Point Types
+
+- ER Diagrams
+
+- List of Automatically Populated Points
+
+- [Roadmap](https://github.com/NREL/alfalfa/wiki/Roadmap)
+
+- [OpenStudio Measures](https://github.com/NREL/alfalfa/wiki/OpenStudio-Measures)
+
+- [Electric Vehicle Modeling](https://github.com/NREL/alfalfa/wiki/Electric-Vehicle-Modeling)
+
+- [Project Haystack Conformance](https://github.com/NREL/alfalfa/wiki/Project-Haystack-Conformance)
+
 
