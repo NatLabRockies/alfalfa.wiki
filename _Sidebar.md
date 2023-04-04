@@ -15,6 +15,8 @@
 ### Model Setup
 [OpenStudio](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup)
 > [Writable Points](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup#writeable-points-alfalfa-input)
+
+
 [Spawn of EnergyPlus](https://github.com/NREL/alfalfa/wiki/Spawn-Model-Setup)
 
 [Modelica](https://github.com/NREL/alfalfa/wiki/Modelica-Model-Setup)
