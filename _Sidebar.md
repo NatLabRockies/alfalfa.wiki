@@ -14,7 +14,7 @@
 ### Guides
 - [Deploying Alfalfa](https://github.com/NREL/alfalfa/wiki/Deployment)
    - [Deploying with docker-compose](https://github.com/NREL/alfalfa/wiki/Deployment#deploy-with-docker-compose)
-   - Deploying with kubernetes
+   - [Deploying with kubernetes](https://github.com/NREL/alfalfa-helm)
 - [Running Experiments](https://github.com/NREL/alfalfa/wiki/Running-Experiments)
   - [Choosing a Simulation Engine](https://github.com/NREL/alfalfa/wiki/Running-Experiments#guidance-on-choosing-a-simulation-engine)
   - [Advancing a Simulation](https://github.com/NREL/alfalfa/wiki/Running-Experiments#stepping-through-simulations)
