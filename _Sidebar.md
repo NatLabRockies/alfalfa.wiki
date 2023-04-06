@@ -35,10 +35,10 @@
 
 ***
 
-### Development
-- Setting up a Development Environment
-- Deploying Alfalfa for Development
-- [Running Tests](https://github.com/NREL/alfalfa/wiki/Running-Tests)
+### [Development](https://github.com/NREL/alfalfa/wiki/Development)
+- [Setting up a Development Environment](https://github.com/NREL/alfalfa/wiki/Development#setting-up-a-development-environment)
+- [Deploying Alfalfa for Development](https://github.com/NREL/alfalfa/wiki/Development#deploying-alfalfa-for-development)
+- [Running Tests Locally](https://github.com/NREL/alfalfa/wiki/Development#deploying-alfalfa-for-development)
 - [Release Instructions](https://github.com/NREL/alfalfa/wiki/Release-Instructions)
 
 ***
