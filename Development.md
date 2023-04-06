@@ -80,4 +80,20 @@ Run alfalfa with auto reloading and rebuilding of worker and web containers when
     ```bash
     docker compose down
     ```
+## Release Instructions
+1. Release dependent projects as needed (e.g., alfalfa-client).
+2. Update version in `pyproject.toml`, `package.json` and point `alfalfa-client` dependency in `pyproject.toml` to point to released `alfalfa-client`
+3. Create a PR with the release prep branch against `develop`.
+4. Update the change log. It is easiest to use GitHub's "Generate Release Notes" which is accessible on the [Draft New Release Page](https://github.com/NREL/alfalfa/releases/new). Add in a tag and target (to the release prep branch), then click on the "Generate Release Notes".
+5. Wait for tests to pass
+6. Merge to `develop`
+7. Create a tag on `develop` with the format `vX.X.X`
+8. Create PR against `main`. 
+9. Wait for tests and MERGE PR (squashing or rebasing will lead to strange behavior between `main` and `develop`)
+10. After merge to `main` images will automatically be released to Docker Hub under the following images. It is recommended to verify that these images are updated (which can take up to an hour).
+  - [Alfalfa Web](https://hub.docker.com/repository/docker/nrel/alfalfa-web)
+  - [Alfalfa Worker](https://hub.docker.com/repository/docker/nrel/alfalfa-worker)
+  - [Alfalfa Grafana](https://hub.docker.com/repository/docker/nrel/alfalfa-grafana)
+11. Release drafted release in Alfalfa repo
+12. Celebrate!
 
