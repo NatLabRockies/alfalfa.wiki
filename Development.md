@@ -18,7 +18,7 @@ Alfalfa leverages containers for running code and thus has only a few prerequisi
     poetry install
     ```
 
-## Running Alfalfa
+## Deploying Alfalfa for Development
 Alfalfa has several configurations in which it can be run. These can be selected by using combinations of the `docker-compose.yml` files in the repo.
 
 - `docker-compose.yml` is the base compose file needed for all alfalfa deployments
