@@ -52,21 +52,13 @@
 
 ### Reference
 - [Glossary](https://github.com/NREL/alfalfa/wiki/Glossary)
-
 - [Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
-
 - Point Types
-
 - ER Diagrams
-
 - List of Automatically Populated Points
-
 - [Roadmap](https://github.com/NREL/alfalfa/wiki/Roadmap)
-
 - [OpenStudio Measures](https://github.com/NREL/alfalfa/wiki/OpenStudio-Measures)
-
 - [Electric Vehicle Modeling](https://github.com/NREL/alfalfa/wiki/Electric-Vehicle-Modeling)
-
 - [Project Haystack Conformance](https://github.com/NREL/alfalfa/wiki/Project-Haystack-Conformance)
 
 
