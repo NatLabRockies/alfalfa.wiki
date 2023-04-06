@@ -39,7 +39,7 @@
 - [Setting up a Development Environment](https://github.com/NREL/alfalfa/wiki/Development#setting-up-a-development-environment)
 - [Deploying Alfalfa for Development](https://github.com/NREL/alfalfa/wiki/Development#deploying-alfalfa-for-development)
 - [Running Tests Locally](https://github.com/NREL/alfalfa/wiki/Development#deploying-alfalfa-for-development)
-- [Release Instructions](https://github.com/NREL/alfalfa/wiki/Release-Instructions)
+- [Release Instructions](Create a PR with the release prep branch against `develop`.)
 
 ***
 
