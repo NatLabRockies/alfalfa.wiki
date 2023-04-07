@@ -31,7 +31,7 @@
 - Debugging Models
   - Energyplus Models
   - Modelica Models
-- Using Aliases to Find Running Models
+- [Using Aliases to Find Running Models](https://github.com/NREL/alfalfa/wiki/Aliases)
 
 ***
 
