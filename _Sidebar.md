@@ -29,7 +29,7 @@
 
 - [Modelica Model Setup](https://github.com/NREL/alfalfa/wiki/Modelica-Model-Setup)
 - Debugging Models
-  - Energyplus Models
+  - [Energyplus Models](https://github.com/NREL/alfalfa/wiki/Troubleshooting-Models#common-issues-with-energyplus-models)
   - Modelica Models
 - [Using Aliases to Find Running Models](https://github.com/NREL/alfalfa/wiki/Aliases)
 
