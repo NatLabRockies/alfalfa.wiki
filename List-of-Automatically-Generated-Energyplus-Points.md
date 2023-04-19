@@ -18,6 +18,13 @@
 | `<loop> Return Air Flow Sensor` | `Return Air Node` | `System Node Mass Flow Rate` | OS |
 | `<loop> Exhaust Air Temp Sensor` | `Relief Air Node` | `System Node Temperature` | OS |
 | `<loop> Exhaust Air Flow Sensor` | `Relief Air Node` | `System Node Mass Flow Rate` | OS |
+| `<loop> Outside Air Damper Sensor` | `Relief Air Node` | `Air System Outdoor Air Flow Fraction` | OS |
+
+| Display Name Format | Actuator Type | Control Type | Measure Type |
+|---|---|---|--|
+| `<loop>_Outside_Air_Damper_CMD>` | `Controller Outdoor Air` | `Air Mass Flow Rate` | OS |
+| Note: Air damper cmd is normalized to percentage control |
+
 
 ## Site Points
 
