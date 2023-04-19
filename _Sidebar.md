@@ -55,7 +55,7 @@
 - [Architecture](https://github.com/NREL/alfalfa/wiki/Architecture)
 - Point Types
 - ER Diagrams
-- List of Automatically Populated Points
+- [List of Automatically Populated Points](https://github.com/NREL/alfalfa/wiki/List-of-Automatically-Generated-Energyplus-Points)
 - [Roadmap](https://github.com/NREL/alfalfa/wiki/Roadmap)
 - [OpenStudio Measures](https://github.com/NREL/alfalfa/wiki/OpenStudio-Measures)
 - [Electric Vehicle Modeling](https://github.com/NREL/alfalfa/wiki/Electric-Vehicle-Modeling)
