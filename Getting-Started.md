@@ -22,6 +22,7 @@ If you do not already have a model configured for use with Alfalfa, several step
 Refer to the following how-to guides for each simulation engine: 
 
 [OpenStudio Model Setup](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup)
+
 [Modelica Model Setup](https://github.com/NREL/alfalfa/wiki/Modelica-Model-Setup)
 
 A simple OpenStudio example file is available is available [here](https://github.com/NREL/alfalfa-notebooks/tree/main/twobldgs) which is pre-configured for upload to Alfalfa and can be used for testing purposes.
