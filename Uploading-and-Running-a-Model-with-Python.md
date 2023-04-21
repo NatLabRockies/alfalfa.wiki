@@ -26,13 +26,14 @@ from pprint import pprint
 
 
 ### Create new alfalfa client object
-If you are running the alfalfa server locally no changes are required. If not, change the the url in the second cell ('[http://localhost](http://localhost/)' by default) to the url of your alfalfa server. (Trailing slashes in the URL can lead to errors. This is a known issue that will be fixed in the future.
+First, we will initialize a alfalfa client object as follows:
 
 ``` Python
 ac = AlfalfaClient(host='http://localhost')
 
 ```
 
+If you are running the alfalfa server locally no changes in the above code are required. If not, change the the url in the second cell ('[http://localhost](http://localhost/)' by default) to the url of your alfalfa server. (Trailing slashes in the URL can lead to errors. This is a known issue that will be fixed in the future.
 ### Define path to model
 If you do not already have a model configured for use with alfalfa, a directory containing the model and all necessary components can be found [here](https://github.com/NREL/alfalfa-notebooks/tree/main/twobldgs). The model path can be a directory (for OSWs) or a file (.zip for OSWs or .fmu).
 
