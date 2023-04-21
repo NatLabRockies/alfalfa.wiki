@@ -26,7 +26,7 @@ from pprint import pprint
 
 
 ### Create new alfalfa client object
-First, we will initialize a alfalfa client object as follows:
+First, we will initialize an alfalfa client object as follows:
 
 ``` Python
 ac = AlfalfaClient(host='http://localhost')
