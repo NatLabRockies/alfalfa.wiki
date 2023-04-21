@@ -9,10 +9,10 @@ The main goals of Alfalfa include the following:
 
 ## Why use Alfalfa?
 
-### Consolidation: 
+### Consolidation
 Alfalfa handles all the details for running energy models with a variety of engines, including IO to the running model.  These implementation details are obscure, time consuming, and error prone when tackled on a project-by-project basis. ​Similarly, Alfalfa handles the details of implementing industry standard control interfaces.  The modular architecture allows you to pick and choose the right engine and interface for your application.  
 
 Need something new? Consider contributing to the project instead of re-inventing to stand something up end-to-end for your application.
 
-### Abstraction: 
+### Abstraction
 For project workflows that leverage Alfalfa, the entire model, including modeling engine, can be swapped out without affecting other components in the workflow. Replacing an OpenStudio model with a Modelica-generated FMU is as simple as uploading a different file.
