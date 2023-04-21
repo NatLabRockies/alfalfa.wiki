@@ -30,7 +30,7 @@ A simple OpenStudio example file is available is available [here](https://github
 ### Choosing a Simulation Engine
 For new users, OpenStudio models are the most straightforward to set up and there are a variety of pre-built reference models available that may be configured for use with alfalfa, including the [Prototype Building Models](https://www.energycodes.gov/prototype-building-models) maintained by PNNL. 
 
-However, there are some limitations in regards to controls modeling with OpenStudio models. Therefore it is important to understand these limitations, as described in the [Running Experiments guide](https://github.com/NREL/alfalfa/wiki/Running-Experiments) If advanced controls analysis is required, it may be necessary to utilize a different simulation engine, such as Modelica. 
+However, there are some limitations in regards to controls modeling with OpenStudio models. Therefore it is important to understand these limitations, as described in the [Running Experiments guide](https://github.com/NREL/alfalfa/wiki/Running-Experiments). If advanced controls analysis is required, it may be necessary to utilize a different simulation engine, such as Modelica. 
 
 
 ## Interact with Your Models
@@ -39,6 +39,7 @@ Alfalfa servers can be interacted with in 3 ways:
 1. Alfalfa GUI
 2. alfalfa-client
 3. Alfalfa API
+
 All three of these methods enable you to upload models and step through the simulations in real time, at a specified timescale, or via an external call. Refer to "[Stepping Through Simulations](https://github.com/NREL/alfalfa/wiki/Running-Experiments#stepping-through-simulations)" for a detailed description of these three ways of stepping through a model. 
 
 ### Alfalfa GUI
@@ -58,4 +59,4 @@ Alfalfa also enables interaction over a REST API. API documentation is available
 
 # Troubleshooting
 
-Several common issues  are outlined in the guide [Troubleshooting Models](https://github.com/NREL/alfalfa/wiki/Troubleshooting-Models). If your issue is not described here, or if you encounter any bugs, please submit an issue please [submit an issue](https://github.com/NREL/alfalfa/issues) on github.
+Several common issues  are outlined in the guide [Troubleshooting Models](https://github.com/NREL/alfalfa/wiki/Troubleshooting-Models). If your issue is not described here, or if you encounter any bugs, please [submit an issue](https://github.com/NREL/alfalfa/issues) on github.
