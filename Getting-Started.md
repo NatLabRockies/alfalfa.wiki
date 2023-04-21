@@ -1,5 +1,5 @@
 
-# Getting Started
+## Overview
 Though Alfalfa can support a variety of deployment architectures and use cases, a majority of projects using Alfalfa will generally follow the following workflow:  
 1. Get alfalfa instance
 2. Configure a model 
