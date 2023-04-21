@@ -4,6 +4,7 @@ Though Alfalfa can support a variety of deployment architectures and use cases, 
 1. Get alfalfa instance
 2. Configure a model 
 3. Run and interact with your model
+
 The sections below will describe these steps and link to relevant documentation. 
 
 ## Getting an Alfalfa Instance
