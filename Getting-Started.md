@@ -57,6 +57,6 @@ Alfalfa also enables interaction over a REST API. API documentation is available
 [http://localhost/docs](http://localhost/docs).
 
 
-# Troubleshooting
+## Troubleshooting
 
 Several common issues  are outlined in the guide [Troubleshooting Models](https://github.com/NREL/alfalfa/wiki/Troubleshooting-Models). If your issue is not described here, or if you encounter any bugs, please [submit an issue](https://github.com/NREL/alfalfa/issues) on github.
