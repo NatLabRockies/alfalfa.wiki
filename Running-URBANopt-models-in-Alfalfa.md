@@ -21,6 +21,6 @@ The script can take OpenStudio models and the weather file from an URBANopt simu
 
     The script generates this workflow file and adds folder paths as specified by the user.
     The following values are added by the user to define the folder paths:  
-    - `uo_folder` : URBANopt Scenario name
+    - `uo_folder` : URBANopt Scenario Directory
     - `weather`: Weather file name used in the URBANopt project
     - `workflow`: OpenStudio workflow file name
