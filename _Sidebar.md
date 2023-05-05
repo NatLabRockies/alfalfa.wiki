@@ -28,6 +28,7 @@
   - [Uploading to Alfalfa](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup#setting-up-an-osw)
 
 - [Modelica Model Setup](https://github.com/NREL/alfalfa/wiki/Modelica-Model-Setup)
+- [Running URBANopt models in Alfalfa](https://github.com/NREL/alfalfa/wiki/Running-URBANopt-models-in-Alfalfa)
 - Debugging Models
   - [Energyplus Models](https://github.com/NREL/alfalfa/wiki/Troubleshooting-Models#common-issues-with-energyplus-models)
   - Modelica Models
