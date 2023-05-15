@@ -29,14 +29,12 @@ There are existing Alfalfa instances available to you if this supports your use 
 If you do not have access to an existing Alfalfa instance, or require a standalone deployment for your use case, refer to the [deployment guide](https://github.com/NREL/alfalfa/wiki/Deployment) for instructions to deploy via docker-compose, Docker Swarm, or Kubernetes.
 
 ## Running your first model
-Link to [[Uploading and Running a Model (UI)]]
-Link to [[Uploading-and-Running-a-Model-with-Python]]??
+Once you have a properly configured simulation model, you are ready to upload this model to an alfalfa server and interactively run simulations. Refer to [[Uploading and Running a Model (UI)]] for a an overview of uploading and running model with the UI and refer to [[Uploading-and-Running-a-Model-with-Python]] for an overview of interacting with models with alfalfa-client.
 
 # Documentation Overview
-- Diataxis overview
-- Link to possible table of contents??
-	- this could give us opportunity to group concepts by both doc type and possibly also topic?
-	- would also make it harder to maintain
+This documentation is organized according to the Diataxis framwork (CITE), which is separated into Tutorials, How-to Guides, Reference Articles, and Topic articles. All document pages are grouped accordingly in the wiki sidebar. 
+
+The sections below will describe a general workflow for using Alfalfa, and link to relevant documentation for these steps.
 
 # Next Steps
 ## Alfalfa Workflow
