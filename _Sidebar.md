@@ -36,6 +36,11 @@
 
 ***
 
+### Explanation
+- Lifecycle of An Alfalfa Site
+
+***
+
 ### [Development](https://github.com/NREL/alfalfa/wiki/Development)
 - [Setting up a Development Environment](https://github.com/NREL/alfalfa/wiki/Development#setting-up-a-development-environment)
 - [Deploying Alfalfa for Development](https://github.com/NREL/alfalfa/wiki/Development#deploying-alfalfa-for-development)
