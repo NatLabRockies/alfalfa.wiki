@@ -10,7 +10,7 @@ An OSW can be designed using the OpenStudio application or by defining a directo
 
 Your model must be contained in a folder following this format for upload to Alfalfa. To upload through the Alfalfa UI, this folder must be compressed in a .zip folder.
 
-## OSW File
+## OSW File Format
 The .osw file is a JSON file format which describes the files contained in the above folder structure. An example of an .osw file is also provided below, where the "steps" entry describes the relevant measures in this workflow. 
 
 ```json
