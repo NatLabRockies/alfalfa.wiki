@@ -8,7 +8,7 @@ An OSW can be designed using the OpenStudio application or by defining a directo
 - path/to/my_model/measures/…[insert measure directories]
 - path/to/my_model/files/desired_weather_file.epw
 
-Your model must be contained in a folder following this format for upload to Alfalfa. To upload to Alfalfa UI, this folder must be compressed in a .zip folder.
+Your model must be contained in a folder following this format for upload to Alfalfa. To upload through the Alfalfa UI, this folder must be compressed in a .zip folder.
 
 ## OSW File
 The .osw file is a JSON file format which describes the files contained in the above folder structure. An example of an .osw file is also provided below, where the "steps" entry describes the relevant measures in this workflow. 
