@@ -23,7 +23,7 @@ All alfalfa-client code is available on a github repository [here](https://githu
 - [pyenv](https://github.com/pyenv/pyenv#installation) for managing python versions
 - [poetry](https://python-poetry.org/docs/#installation) for managing environment
 - [pre-commit](https://pre-commit.com/#install) for managing code styling
-- [tox](https://tox.wiki/en/latest/index.html) for running tests in isolated build environments. 
+- [tox](https://tox.wiki/en/latest/index.html) for running tests in isolated build environments 
 
 Assuming poetry is installed and the necessary python versions are installed, run the following commands:
 
