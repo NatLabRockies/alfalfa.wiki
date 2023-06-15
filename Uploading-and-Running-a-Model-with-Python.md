@@ -1,8 +1,6 @@
-
-This tutorial has the following learning objectives:
-1. Use python to interact with the Alfalfa API through `alfalfa-client` 
-2. Upload models to alfalfa server
-3. Step through simulations, change input values, and view simulation outputs 
+This tutorial shows you how to interact with the Alfalfa API using Python and the [alfalfa-client](https://github.com/NREL/alfalfa-client) Python package. You will learn to:
+1. Upload models to a running Alfalfa deployment, and
+1. Step through simulations, change input values, and view simulation outputs 
 
 Note: this tutorial assumes that you have already set up a python environment with python version 3.8 or higher. A repository containing jupyter notebooks containing the code in this tutorial, example models, and more detailed instructions to set up a python environment can be found at [alfalfa-notebooks](https://github.com/NREL/alfalfa-notebooks).
 
