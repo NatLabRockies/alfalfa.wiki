@@ -1,6 +1,6 @@
 
 This tutorial has the following learning objectives:
-1. Use python to interact with an alfalfa server through `alfalfa-client` 
+1. Use python to interact with the Alfalfa API through `alfalfa-client` 
 2. Upload models to alfalfa server
 3. Step through simulations, change input values, and view simulation outputs 
 
