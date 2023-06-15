@@ -9,7 +9,7 @@ On starting a run, Alfalfa has 3 settings available that impact the rate at whic
 4.	It will stop if the model has advanced enough times such that the end datetime has passed or if it is specifically told to stop.
 
 ## Advance at a specified timescale
-1.	In this scenario, the timescale parameter is used to control the rate at which the internal clock advances through the simulation.  It represents the integer ratio of model_time:real_time.  For example, a value of 5 means that the simulation will advance at 5x the rate of real time.  In other words, one minute of simulation time will occur every 12 seconds of real time.
+1.	In this scenario, the timescale parameter is used to control the rate at which the internal clock advances through the simulation.  It represents the integer ratio of model_time:real_time.  For example, a value of 5 means that the simulation will advance at 5x the rate of real time.  In other words, the simulation advance one minute for every 12 seconds of real time.
 2.	Regardless of the start time specified for the run, the simulation will begin running.
 3.	Upon reaching the time to advance, Alfalfa will look for any points from external sources, write these into the simulation, and advance the simulation one time step (1-minute in model time).
 4.	It then waits X time in real time before advancing through the next time step.
