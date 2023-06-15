@@ -1,6 +1,5 @@
 ## OSW Folder Structure
-Alfalfa's OpenStudio support is exclusively through an [OpenStudio Workflow](https://nrel.github.io/OpenStudio-user-documentation/reference/command_line_interface/#osw-structure) (OSW). An OpenStudio workflow describes a simulation workflow; including loading and OpenStudio seed model, any OpenStudio model measures that will be applied to this model, and the weather file that the simulation will be run against. 
-
+Alfalfa's OpenStudio and EnergyPlus support is exclusively through uploads of models structured as [OpenStudio Workflows](https://nrel.github.io/OpenStudio-user-documentation/reference/command_line_interface/#osw-structure) (OSW). An OpenStudio workflow describes a simulation workflow, including OpenStudio seed model, any OpenStudio model measures that will be applied to this model, and the weather file that the simulation will be run against. 
 
 An OSW can be designed using the OpenStudio application or by defining a directory structure with the necessary files. The standard directory structure generally takes the form:
 - path/to/my_model/my_model.osm
