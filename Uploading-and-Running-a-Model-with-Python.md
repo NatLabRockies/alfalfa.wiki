@@ -23,17 +23,17 @@ from pprint import pprint
 ```
 
 
-### Create new alfalfa client object
-First, we will initialize an alfalfa client object as follows:
+### Create new Alfalfa Client object
+First, we will initialize an Alfalfa Client object as follows:
 
 ``` Python
 ac = AlfalfaClient(host='http://localhost')
 
 ```
 
-If you are running the alfalfa server locally no changes in the above code are required. If not, change the the url in the second cell ('[http://localhost](http://localhost/)' by default) to the url of your alfalfa server. Note:Trailing slashes in the URL can lead to errors. This is a known issue that will be fixed in the future.
+If you are running Alfalfa locally no changes in the above code are required. If not, change the the url in the second cell ('[http://localhost](http://localhost/)' by default) to the url of your Alfalfa deployment. Note:Trailing slashes in the URL can lead to errors. This is a known issue that will be fixed in the future.
 ### Define path to model
-If you do not already have a model configured for use with alfalfa, a directory containing the model and all necessary components can be found [here](https://github.com/NREL/alfalfa-notebooks/tree/main/twobldgs). The model path can be a directory (for OSWs) or a file (.zip for OSWs or .fmu).
+If you do not already have a model configured for use with Alfalfa, a directory containing the model and all necessary components can be found [here](https://github.com/NREL/alfalfa-notebooks/tree/main/twobldgs). The model path can be a directory (for OSWs) or a file (.zip for OSWs or .fmu).
 
 Assuming you have saved this directory in your project folder, the path may be defined as:
 
@@ -41,7 +41,7 @@ Assuming you have saved this directory in your project folder, the path may be d
 model_path = './twobldgs'
 ```
 
-### Upload models to alfalfa
+### Upload models to Alfalfa
 The `ac.submit` function returns the site_id which is used to interact with that specific site over the API. 
 
 ``` Python
@@ -49,7 +49,7 @@ site_id = ac.submit(model_path)
 print(site_id)
 ```
 
-Once you have uploaded your model to alfalfa, sites can be viewed in the GUI at [http://localhost/sites](http://localhost/sites).
+Once you have uploaded your model to Alfalfa, sites can be viewed in the GUI at [http://localhost/sites](http://localhost/sites).
 
 ### Define Parameters to run the simulations
 First, we will define variables for our simulation start and end time using datetime objects:
@@ -117,7 +117,7 @@ for _ in range(timesteps):
     print(f"Model advanced to time: {ac.get_sim_time(site_id)}")
 ```
 
-Each time the `ac.advance` function is called, the simulation will advance 1 timestep. Currently in alfalfa, each timestep is hardcoded to 1 minute.
+Each time the `ac.advance` function is called, the simulation will advance 1 timestep. Currently in Alfalfa, each timestep is hardcoded to 1 minute.
 
 ### Get model's outputs
 
