@@ -1,4 +1,4 @@
-This page walks through what happens in Alfalfa at different points in a site's life
+This page walks through the stages involved in uploading and running a model. Note that many of these actions (e.g. preprocessing) are triggered automatically.
 
 ## Model Upload
 When a model is uploaded to Alfalfa it is assigned a unique identifier and saved to an S3 bucket. A database entry is also created which links together the id, bucket location, and original filename it had. 
@@ -21,7 +21,7 @@ After invoking the job it may take some time before it starts running. This is d
 ### Running
 Once running the model can be interacted with by setting the points associated with the `run`. This is usually done via the REST API. At every timestep the job will pull the new values and, after executing a timestep, push updated output values. If the job is configured to use an internal clock the model will advance on its own in accordance to the set timescale. Otherwise a message must be sent to the job telling it to advance the model. 
 
-### Completing and Cleanup
+## Completing and Cleanup
 After a model either reaches a set end time or is terminated via a command it will reupload all of the files it generated to the S3 bucket and exit. 
 
 ## Errors
