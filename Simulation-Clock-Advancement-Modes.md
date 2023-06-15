@@ -1,4 +1,6 @@
-Once you start a simulation run in Alfalfa, the clock will always advance in 1 minute timesteps, and all output variables will be available at this interval. However, Alfalfa has 3 parameters available when starting a run which impact the rate at which the simulation clock advances: timescale, externalClock, and realtime. These modes are described below:
+When interacting with simulation, there are two clocks to consider: real world and simulation. All output variables reflect the state of the simulation at current simulation time. Alfalfa is configured to advance models in one minute time steps. These means that every time you advance the model, the simulation clock advances by one minute.  For many applications, the relationship between real world time and simulated time is crucial.  For example, for hardware-in-the-loop experimentation, hardware is bound to real-world time and therefor the simulation must also remain in sync to real time.  
+
+Alfalfa has 3 settings available when starting a run which impact the rate at which the simulation clock advances: timescale, externalClock, and realtime. These modes are described below:
 
 ## Advance via an external clock
 1.	In this scenario, the model will only advance when explicitly told to advance by an external call.  It has no regard for real time passing but sits in an idle state until told to advance.  The simulation starts at the specified start time.
