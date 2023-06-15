@@ -5,7 +5,7 @@ This tutorial shows you how to interact with the Alfalfa API using Python and th
 Note: this tutorial assumes that you have already set up a python environment with python version 3.8 or higher. A repository containing jupyter notebooks containing the code in this tutorial, example models, and more detailed instructions to set up a python environment can be found at [alfalfa-notebooks](https://github.com/NREL/alfalfa-notebooks).
 
 ## Setup 
-Before attempting this tutorial, you should either have the [Alfalfa stack deployed](https://github.com/NREL/alfalfa/wiki/Deployment) locally or have the url for the alfalfa host you are using.
+Before attempting this tutorial, you should either have the [Alfalfa stack deployed](https://github.com/NREL/alfalfa/wiki/Deployment) locally or have the url for the remote Alfalfa deployment that you are using.
 
 ### Install and import packages
 `alfalfa-client` is available on PyPI and may be installed with pip as follows:
