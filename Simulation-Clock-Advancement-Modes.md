@@ -19,6 +19,5 @@ On starting a run, Alfalfa has 3 settings available that impact the rate at whic
 ## Advance in real time
 1.	This scenario is similar to the timescale with the following caveats.
 2.	The timescale parameter is always one (i.e. the model advances one minute in model time for every one minute that passes in real time).
-3.	If the specified model start time has already passed in real time, the start time will be overwritten to the current time and the simulation will begin.  However, if the specified model start time has not already passed in real time, the simulation will not begin until that time in real time is reached.
-4.	It will then proceed until it has reached the specified end datetime or if it is specifically told to stop.
-5.	All external calls to advance the simulation are ignored.
+3.	It will then proceed until it has reached the specified end datetime or if it is specifically told to stop.
+4.	All external calls to advance the simulation are ignored.
