@@ -43,6 +43,7 @@ Further, documents across these types are split into categories which generally 
 - Alfalfa Deployment
 - Alfalfa Interaction
 - Development
+
 These categories and the documents within will be outlined in the following sections. 
 
 ## General Documents
