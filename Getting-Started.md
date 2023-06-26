@@ -46,39 +46,57 @@ These categories and the documents within will be outlined in the following sect
 
 ## General Documents
 **Tutorials:**
+
 **Guides:**
+
 **Reference:**
+
 **Explanation:**
 
 ## Model Configuration Documents
 ### Openstudio
 **Tutorials:**
+
 **Guides:**
+
 **Reference:**
+
 **Explanation:**
 
 ### Modelica
 **Tutorials:**
+
 **Guides:**
+
 **Reference:**
+
 **Explanation:**
 
 
 ## Alfalfa Deployment Documents
 **Tutorials:**
+
 **Guides:**
+
 **Reference:**
+
 **Explanation:**
 
 ## Alfalfa Interaction Documents
 **Tutorials:**
+
 **Guides:**
+
 **Reference:**
+
 **Explanation:**
 
 
 ## Alfalfa Development Documents
 **Tutorials:**
+
 **Guides:**
+
 **Reference:**
+
 **Explanation:**
