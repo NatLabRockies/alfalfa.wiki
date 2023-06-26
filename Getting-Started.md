@@ -37,6 +37,7 @@ This documentation is organized according to the Diataxis framwork (CITE), which
 - **How-to guides:** Step by step and instructions to accomplish a particular task, may start in middle of process and assume background knowledge
 - **Explanation:** Provide a higher level perspective to a topic to encourage understandin
 - **Reference:** Provide technical information on a specific topic or part of software, may link to how-to guides, explanation, and tutorials as necessary
+
 Further, documents across these types are split into categories which generally follow the workflow one will follow when setting up a new project, including: 
 - Model Configuration
 - Alfalfa Deployment
