@@ -5,7 +5,7 @@
 Alfalfa is an open source web application forged in the melting pot of Building Energy Modeling (BEM), Building Controls, and Software Engineering domain expertise.​ Alfalfa transforms a Building Energy Models (BEMs) into virtual buildings by providing industry standard building control interfaces for interacting with models as they run.​  From a software engineering perspective, Alfalfa leverages widely adopted open source products and is architected according to best practices for a robust, modular, and scalable architecture.
 
 The main goals of Alfalfa include the following:
-1.	Provide an industry-standard API for co-simulation through which an OpenStudio/EnergyPlus, Spawn, or Modelica model can be interacted with.  Alfalfa supports upload of osw, fmu, or zip (a zipped-up version of the OpenStudio workflow directory structure) files.
+1.	Provide an industry-standard API for co-simulation through which an OpenStudio/EnergyPlus, Spawn, or Modelica model can be interacted with. 
 2.	Support large-scale parallel building simulation using commodity cloud computing resources such as AWS.
 3.	Provide a RESTful interface for uploading, starting, and stopping simulation(s), as well as a simple user interface for these tasks.
 
@@ -32,61 +32,53 @@ If you do not have access to an existing Alfalfa instance, or require a standalo
 Once you have a properly configured simulation model, you are ready to upload this model to an alfalfa server and interactively run simulations. Refer to [[Uploading and Running a Model (UI)]] for a an overview of uploading and running model with the UI and refer to [[Uploading-and-Running-a-Model-with-Python]] for an overview of interacting with models with alfalfa-client.
 
 # Documentation Overview
-This documentation is organized according to the Diataxis framwork (CITE), which is separated into Tutorials, How-to Guides, Reference Articles, and Topic articles. All document pages are grouped accordingly in the wiki sidebar. 
+This documentation is organized according to the Diataxis framwork (CITE), which is separated into Tutorials, How-to Guides, Reference Articles, and Topic articles. These documents have goals as described below: 
+- **Tutorials:** Concretely guide a user to a meaningful and attainable outcome, follow a workflow from start to finish and assume no background knowledge
+- **How-to guides:** Step by step and instructions to accomplish a particular task, may start in middle of process and assume background knowledge
+- **Explanation:** Provide a higher level perspective to a topic to encourage understandin
+- **Reference:** Provide technical information on a specific topic or part of software, may link to how-to guides, explanation, and tutorials as necessary
+Further, documents across these types are split into categories which generally follow the workflow one will follow when setting up a new project, including: 
+- Model Configuration
+- Alfalfa Deployment
+- Alfalfa Interaction
+- Development
+These categories and the documents within will be outlined in the following sections. 
 
-The sections below will describe a general workflow for using Alfalfa, and link to relevant documentation for these steps.
+## General Documents
+**Tutorials:**
+**Guides:**
+**Reference:**
+**Explanation:**
 
-# Next Steps
-## Alfalfa Workflow
-Though Alfalfa can support a variety of deployment architectures and use cases, a majority of projects using Alfalfa will generally follow the following workflow:  
-1. Configure a model 
-2. Run and interact with your model
-3. Acess simulation results
-## Configure Your Models
+## Model Configuration Documents
+### Openstudio
+**Tutorials:**
+**Guides:**
+**Reference:**
+**Explanation:**
 
-### Model Setup
-If you do not already have a model configured for use with Alfalfa, several steps must be taken in order to enable OpenStudio/EnergyPlus, Spawn, or Modelica models to interact with Alfalfa. 
-Refer to the following how-to guides for each simulation engine: 
-
-[OpenStudio Model Setup](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup)
-
-[Modelica Model Setup](https://github.com/NREL/alfalfa/wiki/Modelica-Model-Setup)
-
-A simple OpenStudio example file is available is available [here](https://github.com/NREL/alfalfa-notebooks/tree/main/twobldgs) which is pre-configured for upload to Alfalfa and can be used for testing purposes.
-
-### Choosing a Simulation Engine
-For new users, OpenStudio models are the most straightforward to set up and there are a variety of pre-built reference models available that may be configured for use with alfalfa, including the [Prototype Building Models](https://www.energycodes.gov/prototype-building-models) maintained by PNNL. 
-
-However, there are some limitations in regards to controls modeling with OpenStudio models. Therefore it is important to understand these limitations, as described in the [Running Experiments guide](https://github.com/NREL/alfalfa/wiki/Running-Experiments). If advanced controls analysis is required, it may be necessary to utilize a different simulation engine, such as Modelica. 
-
-
-## Interact with Your Models
-Once you have a properly configured simulation model, you are ready to upload this model to an alfalfa server and interactively run simulations. 
-Alfalfa servers can be interacted with in 3 ways: 
-1. Alfalfa GUI
-2. alfalfa-client
-3. Alfalfa API
-
-All three of these methods enable you to upload models and step through the simulations in real time, at a specified timescale, or via an external call. Refer to "[Stepping Through Simulations](https://github.com/NREL/alfalfa/wiki/Running-Experiments#stepping-through-simulations)" for a detailed description of these three ways of stepping through a model. 
-
-### Alfalfa GUI
-The Alfalfa GUI is available at the URL of your alfalfa server ('[http://localhost](http://localhost/)' by default). This is the simplest way to quickly upload model and run a simulation. However, the GUI does not have functionality to change input points, so typically the best way to do so is through `alfalfa-client`.
-
-Refer to the "Uploading and Running a Model with Alfalfa GUI" (TODO) tutorial to get started. 
-
-### alfalfa-client
-The `alfalfa-client` is available as a python package (github repo available [here](https://github.com/NREL/alfalfa-client)). This package has built-in functionality to step through a model, change input points, access simulation outputs, among others. Code documentation detailing all functionality is available [here](https://nrel.github.io/alfalfa-client/). 
-
-A getting started tutorial detailing the process of uploading and interacting with a model is available at "[Uploading and Running a Model with Python](https://github.com/NREL/alfalfa/wiki/Uploading-and-Running-a-Model-with-Python)".
-
-### Alfalfa API
-Alfalfa also enables interaction over a REST API. API documentation is available at 
-[http://localhost/docs](http://localhost/docs).
-
-## Access Simulation Results
-TODO
+### Modelica
+**Tutorials:**
+**Guides:**
+**Reference:**
+**Explanation:**
 
 
-## Troubleshooting
+## Alfalfa Deployment Documents
+**Tutorials:**
+**Guides:**
+**Reference:**
+**Explanation:**
 
-Several common issues  are outlined in the guide [Troubleshooting Models](https://github.com/NREL/alfalfa/wiki/Troubleshooting-Models). If your issue is not described here, or if you encounter any bugs, please [submit an issue](https://github.com/NREL/alfalfa/issues) on github.
+## Alfalfa Interaction Documents
+**Tutorials:**
+**Guides:**
+**Reference:**
+**Explanation:**
+
+
+## Alfalfa Development Documents
+**Tutorials:**
+**Guides:**
+**Reference:**
+**Explanation:**
