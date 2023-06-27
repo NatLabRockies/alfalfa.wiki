@@ -18,7 +18,7 @@ run_id = create_run_from_model(_model_id)
 ```
 Similar to the upload_model functionality, either a list of model IDs or a single model ID can be passed to this function. 
 
-Once a run has been created, the simulation will have an associated status (see [[Statuses]]) which can be returned as follows: 
+Once a run has been created, the simulation will have an associated status (see ["Statuses"](https://github.com/NREL/alfalfa/wiki/Statuses)) which can be returned as follows: 
 ```python
 run_status = status(run_id)
 ```
