@@ -58,11 +58,16 @@ These categories and the documents within will be outlined in the following sect
 ## Model Configuration Documents
 ### Openstudio
 **Tutorials:**
-
+[Getting Started With Alfalfa Measures](https://github.com/NREL/alfalfa/wiki/Getting-Started-With-Alfalfa-Measures)
 **Guides:**
-
+[How to Configure an OpenStudio Model](https://github.com/NREL/alfalfa/wiki/How-to-Configure-an-OpenStudio-Model)
+[How to Create Inputs and Outputs With Measures](https://github.com/NREL/alfalfa/wiki/How-to-Create-Inputs-and-Outputs-With-Measures)
+[How to Run URBANopt models in Alfalfa](https://github.com/NREL/alfalfa/wiki/How-to-Run-URBANopt-models-in-Alfalfa)
+[How to Locally Test OpenStudio Models](https://github.com/NREL/alfalfa/wiki/How-to-Locally-Test-OpenStudio-Models)
 **Reference:**
-
+[Required Structure of OpenStudio Workflow](https://github.com/NREL/alfalfa/wiki/Required-Structure-of-OpenStudio-Workflow)
+[List of Automatically Generated Energyplus Points](https://github.com/NREL/alfalfa/wiki/List-of-Automatically-Generated-Energyplus-Points)
+[Alfalfa EnergyPlus Mixin Methods](https://github.com/NREL/alfalfa/wiki/Alfalfa-EnergyPlus-Mixin-Methods)
 **Explanation:**
 
 ### Modelica
