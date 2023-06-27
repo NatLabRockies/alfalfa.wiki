@@ -1,7 +1,7 @@
-**Note:** All examples in this guide will be shown using the python package  `alfalfa-client`, please see [[How-to-Install-Alfalfa-Client]] for more details on using this package. 
+**Note:** All examples in this guide will be shown using the python package  `alfalfa-client`, please see ["How to Install Alfalfa Client"](https://github.com/NREL/alfalfa/wiki/How-to-Install-Alfalfa-Client) for more details on using this package. 
 
 ## Model upload
-Once you have configured a model for use with Alfalfa, (see [[How to configure an openstudio model]]), your model can be uploaded to an Alfalfa instance where the relevant files will be stored. This model will be assigned a unique identifier which can be used to refer to this model upload. 
+Once you have configured a model for use with Alfalfa, (see ["How to Configure an OpenStudio Model"](https://github.com/NREL/alfalfa/wiki/How-to-Configure-an-OpenStudio-Model)), your model can be uploaded to an Alfalfa instance where the relevant files will be stored. This model will be assigned a unique identifier which can be used to refer to this model upload. 
 
 ``` python
 model_id = upload_model(path_to_my_model)
