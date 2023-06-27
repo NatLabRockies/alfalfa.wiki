@@ -93,3 +93,25 @@ If this runs correctly you should find a `report_outputs.json` file within the `
 ```
 
 If you do not see the file check that the run completed successfully. If the file exists but there are no entries check that you have registered all of your outputs.
+
+### 5. Adding an Input
+Beneath the code added to generate an Output we will create an input which allows the outdoor air temperature to be controlled through Alfalfa.
+
+```Ruby
+# Find the outdoor air node
+outdoor_air_node = workspace.getObjectsByType('OutdoorAir:Node'.to_IddObjectType)[0]
+
+# Get the name of the outdoor air node component
+outdoor_air_node_name = outdoor_air_node.name.get
+
+# Create an Actuator 
+outdoor_air_temp_actuator_input,_ = create_actuator(create_ems_str("Outdoor Air Temperature"), outdoor_air_node_name, "Outdoor Air System Node", "Drybulb Temperature", true)
+
+outdoor_air_temp_actuator_input.display_name = 'Outdoor Air Temperature'
+register_input(outdoor_air_temp_actuator_input)
+
+outdoor_air_temp_actuator_output = create_output_variable(outdoor_air_node_name, 'System Node Temperature')
+outdoor_air_temp_actuator_input.echo = outdoor_air_temp_actuator_output
+
+register_output(outdoor_air_temp_actuator_output)
+```
