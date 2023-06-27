@@ -95,23 +95,38 @@ If this runs correctly you should find a `report_outputs.json` file within the `
 If you do not see the file check that the run completed successfully. If the file exists but there are no entries check that you have registered all of your outputs.
 
 ### 5. Adding an Input
-Beneath the code added to generate an Output we will create an input which allows the outdoor air temperature to be controlled through Alfalfa.
+The code below is added to generate an Input which can be used to control other parts of the model.
 
 ```Ruby
-# Find the outdoor air node
-outdoor_air_node = workspace.getObjectsByType('OutdoorAir:Node'.to_IddObjectType)[0]
+# Create an string for the name of the input variable.
+# create_ems_str takes any string and makes it a valid string that can be used in energyplus
+input_variable_ems_name = create_ems_str('Example Variable')
 
-# Get the name of the outdoor air node component
-outdoor_air_node_name = outdoor_air_node.name.get
+# Create an external interface variable which is used as an input
+input_variable = create_external_variable(input_variable_ems_name)
 
-# Create an Actuator 
-outdoor_air_temp_actuator_input,_ = create_actuator(create_ems_str("Outdoor Air Temperature"), outdoor_air_node_name, "Outdoor Air System Node", "Drybulb Temperature", true)
+# Set the display name to 'Example Variable' this is how we'll find it in the site
+input_variable.display_name = 'Example Variable'
 
-outdoor_air_temp_actuator_input.display_name = 'Outdoor Air Temperature'
-register_input(outdoor_air_temp_actuator_input)
-
-outdoor_air_temp_actuator_output = create_output_variable(outdoor_air_node_name, 'System Node Temperature')
-outdoor_air_temp_actuator_input.echo = outdoor_air_temp_actuator_output
-
-register_output(outdoor_air_temp_actuator_output)
+# Tell Alfalfa that we want this variable to be exposed
+register_input(input_variable)
 ```
+
+At this point you can repeat step 4. and look at the `report_inputs.json` file to confirm that the input is properly generated. At this point you can write to this point in Alfalfa but you can't read the value of it out of the model. The next step will walk through the process of adding an echo to an input so its value can be interrogated.
+
+
+### 6. Adding an Echo to an Input
+The below code shows how to add an echo to the point we created in step 5. so that we can get the value out of the site.
+
+```Ruby
+# Create an output which listens to the value of the input variable
+output_variable = create_ems_output_variable('Example Variable Echo', input_variable_ems_name)
+
+# Set the output as the echo of the input.
+input_variable.echo = output_variable
+
+# Register the output with Alfalfa
+register_output(output_variable)
+```
+
+At this point you should be able to run the model, write to the `Example Variable` input and see the value reflected in the `Example Variable` output.
