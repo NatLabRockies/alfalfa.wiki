@@ -1,4 +1,5 @@
 
+![Screenshot 2023-06-27 at 10 42 02 AM](https://github.com/NREL/alfalfa/assets/50309384/ef0ff6c1-c3e7-4c48-afda-ee181ee70501)
 # Overview
 ## What is Alfalfa?
 
