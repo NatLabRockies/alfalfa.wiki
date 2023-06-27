@@ -96,8 +96,18 @@ These categories and the documents within will be outlined in the following sect
 **Tutorials:**
 
 **Guides:**
+[How to Install Alfalfa Client](https://github.com/NREL/alfalfa/wiki/How-to-Install-Alfalfa-Client) |
+[How to Preprocess and Upload a Model](https://github.com/NREL/alfalfa/wiki/How-to-Preprocess-and-Upload-a-Model) |
+[How to Step Through a Simulation](https://github.com/NREL/alfalfa/wiki/How-to-Step-Through-a-Simulation) |
+[How to View Historical Data in Grafana](https://github.com/NREL/alfalfa/wiki/How-to-View-Historical-Data-in-Grafana) |
+[How to Configure an Alias](https://github.com/NREL/alfalfa/wiki/How-to-Configure-an-Alias) |
+[How to Troubleshoot Models](https://github.com/NREL/alfalfa/wiki/How-to-Troubleshoot-Models) 
 
 **Reference:**
+[Lifecycle of a Site](https://github.com/NREL/alfalfa/wiki/Lifecycle-of-a-Site) |
+[Statuses](https://github.com/NREL/alfalfa/wiki/Statuses) |
+[Simulation Clock Advancement Modes](https://github.com/NREL/alfalfa/wiki/Simulation-Clock-Advancement-Modes) |
+[Alfalfa Client Code Documentation](https://nrel.github.io/alfalfa-client/)
 
 **Explanation:**
 
