@@ -1,7 +1,7 @@
-**Note:** All examples in this guide will be shown using the python package  `alfalfa-client`, please see [[How-to-Install-Alfalfa-Client]] for more details on using this package. 
+**Note:** All examples in this guide will be shown using the python package  `alfalfa-client`, please see ["How to Install Alfalfa Client"](https://github.com/NREL/alfalfa/wiki/How-to-Install-Alfalfa-Client) for more details on using this package. 
 
 ## Start Simulation
-Once a model has been fully preprossesed and a run created as described in [[[How to preprocess and upload a model]]], the simulation can be started.
+Once a model has been fully preprossesed and a run created as described in ["How to Preprocess and Upload a Model"](https://github.com/NREL/alfalfa/wiki/How-to-Preprocess-and-Upload-a-Model), the simulation can be started.
 
 Several parameters are required in order to start a simulation. This includes: 
 - Start time
@@ -9,7 +9,7 @@ Several parameters are required in order to start a simulation. This includes:
 - Timescale
 - External clock
 
-Please see [[Simulation-Clock-Advancement-Modes]] for more information on these parameters. These parameters can be defined as shown below:
+Please see ["Simulation Clock Advancement Modes"](https://github.com/NREL/alfalfa/wiki/Simulation-Clock-Advancement-Modes) for more information on these parameters. These parameters can be defined as shown below:
 ```python
 start_dt = datetime.datetime(2021, 7, 1, 12, 2, 0)
 end_dt = datetime.datetime(2021, 7, 3, 0, 0, 0)
