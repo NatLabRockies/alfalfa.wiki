@@ -81,6 +81,7 @@ These categories and the documents within will be outlined in the following sect
 **Tutorials:**
 [Getting Started with Uploading and Running a Model in Python](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-Python) |
 [Getting Started with Uploading and Running a Model in UI](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-UI)
+
 **Guides:**
 [How to Install Alfalfa Client](https://github.com/NREL/alfalfa/wiki/How-to-Install-Alfalfa-Client) |
 [How to Preprocess and Upload a Model](https://github.com/NREL/alfalfa/wiki/How-to-Preprocess-and-Upload-a-Model) |
@@ -109,5 +110,6 @@ These categories and the documents within will be outlined in the following sect
 [Alfalfa Dependency Version Matrix](https://github.com/NREL/alfalfa/wiki/Alfalfa-Dependency-Version-Matrix) |
 [Projects Which Have Used Alfalfa]() |
 [Glossary](https://github.com/NREL/alfalfa/wiki/Glossary)
+
 **Explanation:**
 [Choosing a Simulation Engine](https://github.com/NREL/alfalfa/wiki/Choosing-a-Simulation-Engine) 
