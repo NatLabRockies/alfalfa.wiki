@@ -59,7 +59,7 @@ These documents walk a user through the necessary steps to deploying an instance
 [General Deployment Considerations](https://github.com/NREL/alfalfa/wiki/Deployment#general-deployment-considerations)
 
 ## Model Configuration Documentation
-These documents walk a user through the process of configuring a simulation model so that it is ready for upload to Alfalfa, including information on exposing points to be interacted with in Alfalfa. Please see ['Choosing a Simulation Engine'] (https://github.com/NREL/alfalfa/wiki/Choosing-a-Simulation-Engine) for more information on which simulation engine will be suitable for your use case.
+These documents walk a user through the process of configuring a simulation model so that it is ready for upload to Alfalfa, including information on exposing points to be interacted with in Alfalfa. Please see [Choosing a Simulation Engine](https://github.com/NREL/alfalfa/wiki/Choosing-a-Simulation-Engine) for more information on which simulation engine will be suitable for your use case.
 
 ### Openstudio
 **Tutorials:**
