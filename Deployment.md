@@ -1,4 +1,4 @@
-# General
+# General Deployment Considerations
 
 Alfalfa is a containerized application that can be deployed via docker-compose, Docker Swarm, or Kubernetes. Experience deploying and troubleshooting [Docker](https://www.docker.com/) applications is a pre-requisite.  
 
@@ -8,7 +8,7 @@ The [Alfalfa Helm Chart](https://github.com/NREL/alfalfa-helm) repo contains res
 1. All deployment instructions here use environment variables that are committed to the repo. These are set to allow local deployments to work seamlessly out of the box, but **it is your responsibility to update any sensitive variables (ie credentials) before deploying.**
 1. Unlike your average web application, Alfalfa is heavily dependent on in-memory state because the underlying models must run in memory.  This means that deployments are not resilient to worker restarts; **if a worker is restarted while a model is running, that model state will be lost.**
 
-# Historian
+# How to Deploy Historian
 
 Alfalfa includes optional Historian functionality, which is enabled by setting the `HISTORIAN_ENABLE=true` environment variable for the worker container and adding two containers to the stack:
 1. InfluxDB for timeseries data storage
@@ -20,7 +20,7 @@ Alfalfa includes optional Historian functionality, which is enabled by setting t
 1. The Historian only considers model time and has no concept of the real-world time as simulations run.  All plots are of model time.
 
 
-# Deploy with `docker-compose`
+# How to Deploy with `docker-compose`
 This assumes that you have installed Docker and docker-compose and are in the root of this repo.  
 1. update [.env](https://github.com/NREL/alfalfa/blob/develop/.env) file: replace any credentials with real values and modify `VERSION_TAG` if appropriate to a tag available on DockerHub. To build the containers yourself, do not run the `pull` command and append `--build` to the `up` commands below.
 2. Without Historian:
@@ -38,7 +38,7 @@ HISTORIAN_ENABLE=true && docker compose -f docker-compose.yml -f docker-compose.
 1. Clean up with `docker compose down` or `docker compose -f docker-compose.yml -f docker-compose.historian.yml down`
 1. To clear the database and delete uploaded models run `docker compose down` with `-v` argument
 
-# Deploy with Docker Swarm
+# How to Deploy with Docker Swarm
 1. Swarm deployments don't load .env, so do that explicitly: `export $(cat .env | xargs)`
 1. Without Historian: `docker stack deploy -c docker-compose.yml alfalfa`
 1. With Historian: `HISTORIAN_ENABLE=true && docker stack deploy -c docker-compose.yml -c docker-compose.historian.yml alfalfa`
