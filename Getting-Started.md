@@ -113,3 +113,8 @@ These categories and the documents within will be outlined in the following sect
 
 **Explanation:**
 [Choosing a Simulation Engine](https://github.com/NREL/alfalfa/wiki/Choosing-a-Simulation-Engine) 
+
+## [Related Repos](https://github.com/NREL/alfalfa/wiki/Related-Repos)
+- [Alfalfa Client](https://github.com/NREL/alfalfa-client)
+- [Alfalfa Notebooks](https://github.com/NREL/alfalfa-notebooks)
+- [Alfalfa BACnet Bridge](https://github.com/nrel/alfalfa-bacnet-bridge)
