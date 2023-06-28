@@ -48,6 +48,8 @@ Further, documents across these types are split into categories which generally 
 These categories and the documents within will be outlined in the following sections. 
 
 ## Alfalfa Deployment Documentation
+These documents walk a user through the necessary steps to deploying an instance of Alfalfa through various methods if an existing deployment is not available. 
+
 **Guides:**
 [How to Deploy with `docker-compose`](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-compose) |
 [How to Deploy with Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-swarm) |
@@ -55,7 +57,10 @@ These categories and the documents within will be outlined in the following sect
 
 **Explanation:**
 [General Deployment Considerations](https://github.com/NREL/alfalfa/wiki/Deployment#general-deployment-considerations)
+
 ## Model Configuration Documentation
+These documents walk a user through the process of configuring a simulation model so that it is ready for upload to Alfalfa, including information on exposing points to be interacted with in Alfalfa. Please see ['Choosing a Simulation Engine'] (https://github.com/NREL/alfalfa/wiki/Choosing-a-Simulation-Engine) for more information on which simulation engine will be suitable for your use case.
+
 ### Openstudio
 **Tutorials:**
 [Getting Started With Alfalfa Measures](https://github.com/NREL/alfalfa/wiki/Getting-Started-With-Alfalfa-Measures)
@@ -78,6 +83,8 @@ These categories and the documents within will be outlined in the following sect
 [How to Configure a Modelica Model](https://github.com/NREL/alfalfa/wiki/How-to-Configure-a-Modelica-Model)
 
 ## Alfalfa Interaction Documentation
+These documents guide a user through the process of uploading a model to an Alfalfa instance and interactively running simulations with these models. 
+
 **Tutorials:**
 [Getting Started with Uploading and Running a Model in Python](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-Python) |
 [Getting Started with Uploading and Running a Model in UI](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-UI)
@@ -99,6 +106,7 @@ These categories and the documents within will be outlined in the following sect
 [Lifecycle of a Site](https://github.com/NREL/alfalfa/wiki/Lifecycle-of-a-Site)
 
 ## Alfalfa Development Documentation
+These documents guide a user through the process of contributing to Alfalfa. 
 **Guides:**
 [How to Set Up a Development Environment](https://github.com/NREL/alfalfa/wiki/Development#how-to-set-up-a-development-environment) | 
 [How to Deploy Alfalfa for Development](https://github.com/NREL/alfalfa/wiki/Development#how-to-deploy-alfalfa-for-development) | 
