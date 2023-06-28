@@ -33,7 +33,7 @@ If you do not have access to an existing Alfalfa instance, or require a standalo
 Once you have a properly configured simulation model, you are ready to upload this model to an alfalfa server and interactively run simulations. Refer to ['Getting Started with Uploading and Running a Model in UI'](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-UI) for a an overview of uploading and running model with the UI and refer to ['Getting Started with Uploading and Running a Model in Python'](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-Python) for an overview of interacting with models with alfalfa-client.
 
 # Documentation Overview
-This documentation is organized according to the Diataxis framwork (CITE), which is separated into Tutorials, How-to Guides, Reference Articles, and Topic articles. These documents have goals as described below: 
+This documentation is organized according to the [Diataxis Framework](https://diataxis.fr), which is separated into Tutorials, How-to Guides, Reference Articles, and Topic articles. These documents have goals as described below: 
 - **Tutorials:** Concretely guide a user to a meaningful and attainable outcome, follow a workflow from start to finish and assume no background knowledge
 - **How-to guides:** Step by step and instructions to accomplish a particular task, may start in middle of process and assume background knowledge
 - **Explanation:** Provide a higher level perspective to a topic to encourage understandin
