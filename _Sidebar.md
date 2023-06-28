@@ -13,7 +13,6 @@
 - [How to Deploy with Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-swarm)
 - [How to Deploy Historian](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-historian) 
 
-***
 
 ## Model Configuration
 
@@ -38,7 +37,6 @@
 #### Guides
 - [How to Configure a Modelica Model](https://github.com/NREL/alfalfa/wiki/How-to-Configure-a-Modelica-Model)
 
-***
 
 ## Alfalfa Interaction
 
@@ -62,7 +60,6 @@
 ### Explanation
 - [Lifecycle of a Site](https://github.com/NREL/alfalfa/wiki/Lifecycle-of-a-Site)
 
-***
 
 ## Alfalfa Development
 
@@ -72,7 +69,7 @@
 - [How to Run Local Tests](https://github.com/NREL/alfalfa/wiki/Development#how-to-run-local-tests)
 - [Release Instructions](https://github.com/NREL/alfalfa/wiki/Development#release-instructions)
 
-*** 
+
 
 ## General
 ### Reference
@@ -84,7 +81,6 @@
 ### Explanation
 - [Choosing a Simulation Engine](https://github.com/NREL/alfalfa/wiki/Choosing-a-Simulation-Engine) 
 
-***
 
 ### [Related Repos](https://github.com/NREL/alfalfa/wiki/Related-Repos)
 - [Alfalfa Client](https://github.com/NREL/alfalfa-client)
