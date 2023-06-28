@@ -30,7 +30,7 @@ There are existing Alfalfa instances available to you if this supports your use 
 If you do not have access to an existing Alfalfa instance, or require a standalone deployment for your use case, refer to the [deployment guide](https://github.com/NREL/alfalfa/wiki/Deployment) for instructions to deploy via docker-compose, Docker Swarm, or Kubernetes.
 
 ## Running your first model
-Once you have a properly configured simulation model, you are ready to upload this model to an alfalfa server and interactively run simulations. Refer to [[Uploading and Running a Model (UI)]] for a an overview of uploading and running model with the UI and refer to [[Uploading-and-Running-a-Model-with-Python]] for an overview of interacting with models with alfalfa-client.
+Once you have a properly configured simulation model, you are ready to upload this model to an alfalfa server and interactively run simulations. Refer to ['Getting Started with Uploading and Running a Model in UI'](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-UI) for a an overview of uploading and running model with the UI and refer to ['Getting Started with Uploading and Running a Model in Python'](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-Python) for an overview of interacting with models with alfalfa-client.
 
 # Documentation Overview
 This documentation is organized according to the Diataxis framwork (CITE), which is separated into Tutorials, How-to Guides, Reference Articles, and Topic articles. These documents have goals as described below: 
@@ -47,16 +47,7 @@ Further, documents across these types are split into categories which generally 
 
 These categories and the documents within will be outlined in the following sections. 
 
-## General Documents
-**Tutorials:**
-
-**Guides:**
-
-**Reference:**
-
-**Explanation:**
-
-## Model Configuration Documents
+## Model Configuration Documentation
 ### Openstudio
 **Tutorials:**
 [Getting Started With Alfalfa Measures](https://github.com/NREL/alfalfa/wiki/Getting-Started-With-Alfalfa-Measures)
@@ -65,6 +56,7 @@ These categories and the documents within will be outlined in the following sect
 [How to Configure an OpenStudio Model](https://github.com/NREL/alfalfa/wiki/How-to-Configure-an-OpenStudio-Model) |
 [How to Create Inputs and Outputs With Measures](https://github.com/NREL/alfalfa/wiki/How-to-Create-Inputs-and-Outputs-With-Measures) |
 [How to Run URBANopt models in Alfalfa](https://github.com/NREL/alfalfa/wiki/How-to-Run-URBANopt-models-in-Alfalfa) |
+[How to Model Electric Vehicles with OpenStudio](https://github.com/NREL/alfalfa/wiki/How-to-Model-Electric-Vehicles-with-OpenStudio) |
 [How to Locally Test OpenStudio Models](https://github.com/NREL/alfalfa/wiki/How-to-Locally-Test-OpenStudio-Models)
 
 **Reference:**
@@ -72,30 +64,27 @@ These categories and the documents within will be outlined in the following sect
 [List of Automatically Generated Energyplus Points](https://github.com/NREL/alfalfa/wiki/List-of-Automatically-Generated-Energyplus-Points) |
 [Alfalfa EnergyPlus Mixin Methods](https://github.com/NREL/alfalfa/wiki/Alfalfa-EnergyPlus-Mixin-Methods)
 
-**Explanation:**
-
 ### Modelica
+
+**Guides:**
+(How to Configure a Modelica Model)[https://github.com/NREL/alfalfa/wiki/How-to-Configure-a-Modelica-Model]
+
+## Alfalfa Deployment Documentation
 **Tutorials:**
 
 **Guides:**
-
+[How to Deploy with `docker-compose`](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-compose) |
+[How to Deploy with Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-swarm) |
+[How to Deploy Historian](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-historian) 
 **Reference:**
 
 **Explanation:**
+(General Deployment Considerations)[https://github.com/NREL/alfalfa/wiki/Deployment#general-deployment-considerations]
 
-
-## Alfalfa Deployment Documents
+## Alfalfa Interaction Documentation
 **Tutorials:**
-
-**Guides:**
-
-**Reference:**
-
-**Explanation:**
-
-## Alfalfa Interaction Documents
-**Tutorials:**
-
+[Getting Started with Uploading and Running a Model in Python](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-Python) |
+[Getting Started with Uploading and Running a Model in UI](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-UI)
 **Guides:**
 [How to Install Alfalfa Client](https://github.com/NREL/alfalfa/wiki/How-to-Install-Alfalfa-Client) |
 [How to Preprocess and Upload a Model](https://github.com/NREL/alfalfa/wiki/How-to-Preprocess-and-Upload-a-Model) |
@@ -105,19 +94,24 @@ These categories and the documents within will be outlined in the following sect
 [How to Troubleshoot Models](https://github.com/NREL/alfalfa/wiki/How-to-Troubleshoot-Models) 
 
 **Reference:**
-[Lifecycle of a Site](https://github.com/NREL/alfalfa/wiki/Lifecycle-of-a-Site) |
 [Statuses](https://github.com/NREL/alfalfa/wiki/Statuses) |
 [Simulation Clock Advancement Modes](https://github.com/NREL/alfalfa/wiki/Simulation-Clock-Advancement-Modes) |
 [Alfalfa Client Code Documentation](https://nrel.github.io/alfalfa-client/)
 
 **Explanation:**
+[Lifecycle of a Site](https://github.com/NREL/alfalfa/wiki/Lifecycle-of-a-Site)
 
-
-## Alfalfa Development Documents
-**Tutorials:**
-
+## Alfalfa Development Documentation
 **Guides:**
+[How to Set Up a Development Environment](https://github.com/NREL/alfalfa/wiki/Development#how-to-set-up-a-development-environment) | 
+[How to Deploy Alfalfa for Development](https://github.com/NREL/alfalfa/wiki/Development#how-to-deploy-alfalfa-for-development) | 
+[How to Run Local Tests](https://github.com/NREL/alfalfa/wiki/Development#how-to-run-local-tests) | 
+[Release Instructions](https://github.com/NREL/alfalfa/wiki/Development#release-instructions)
 
+## General Documentation
 **Reference:**
-
+[Alfalfa Dependency Version Matrix](https://github.com/NREL/alfalfa/wiki/Alfalfa-Dependency-Version-Matrix) |
+[Projects Which Have Used Alfalfa]() |
+[Glossary](https://github.com/NREL/alfalfa/wiki/Glossary)
 **Explanation:**
+[Choosing a Simulation Engine](https://github.com/NREL/alfalfa/wiki/Choosing-a-Simulation-Engine) 
