@@ -107,6 +107,7 @@ These documents guide a user through the process of uploading a model to an Alfa
 
 ## Alfalfa Development Documentation
 These documents guide a user through the process of contributing to Alfalfa. 
+
 **Guides:**
 [How to Set Up a Development Environment](https://github.com/NREL/alfalfa/wiki/Development#how-to-set-up-a-development-environment) | 
 [How to Deploy Alfalfa for Development](https://github.com/NREL/alfalfa/wiki/Development#how-to-deploy-alfalfa-for-development) | 
