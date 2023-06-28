@@ -1,4 +1,4 @@
-## Setting up a Development Environment
+## How to Set Up a Development Environment
 ### Prerequisites
 Alfalfa leverages containers for running code and thus has only a few prerequisites for development 
 1. [Docker](https://www.docker.com/products/docker-desktop/)
@@ -18,7 +18,7 @@ Alfalfa leverages containers for running code and thus has only a few prerequisi
     poetry install
     ```
 
-## Deploying Alfalfa for Development
+## How to Deploy Alfalfa for Development
 Alfalfa has several configurations in which it can be run. These can be selected by using combinations of the `docker-compose.yml` files in the repo.
 
 - `docker-compose.yml` is the base compose file needed for all alfalfa deployments
@@ -36,7 +36,7 @@ Delete containers and associated volumes. Clears all databases, good for cleanin
 #### `docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build`
 Run alfalfa with auto reloading and rebuilding of worker and web containers when source code is updated. `--build` will rebuild images before running.
 
-## Running Tests Locally
+## How to Run Local Tests
 ### Unit Tests
 1. Start services for Alfalfa
     ```bash
