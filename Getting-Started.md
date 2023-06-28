@@ -47,6 +47,14 @@ Further, documents across these types are split into categories which generally 
 
 These categories and the documents within will be outlined in the following sections. 
 
+## Alfalfa Deployment Documentation
+**Guides:**
+[How to Deploy with `docker-compose`](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-compose) |
+[How to Deploy with Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-swarm) |
+[How to Deploy Historian](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-historian) 
+
+**Explanation:**
+(General Deployment Considerations)[https://github.com/NREL/alfalfa/wiki/Deployment#general-deployment-considerations]
 ## Model Configuration Documentation
 ### Openstudio
 **Tutorials:**
@@ -68,16 +76,6 @@ These categories and the documents within will be outlined in the following sect
 
 **Guides:**
 [How to Configure a Modelica Model](https://github.com/NREL/alfalfa/wiki/How-to-Configure-a-Modelica-Model)
-
-## Alfalfa Deployment Documentation
-**Guides:**
-[How to Deploy with `docker-compose`](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-compose) |
-[How to Deploy with Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-swarm) |
-[How to Deploy Historian](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-historian) 
-**Reference:**
-
-**Explanation:**
-(General Deployment Considerations)[https://github.com/NREL/alfalfa/wiki/Deployment#general-deployment-considerations]
 
 ## Alfalfa Interaction Documentation
 **Tutorials:**
