@@ -109,12 +109,9 @@ These categories and the documents within will be outlined in the following sect
 **Reference:**
 [Alfalfa Dependency Version Matrix](https://github.com/NREL/alfalfa/wiki/Alfalfa-Dependency-Version-Matrix) |
 [Projects Which Have Used Alfalfa]() |
-[Glossary](https://github.com/NREL/alfalfa/wiki/Glossary)
+[Glossary](https://github.com/NREL/alfalfa/wiki/Glossary) |
+[Related Repos](https://github.com/NREL/alfalfa/wiki/Related-Repos)
 
 **Explanation:**
 [Choosing a Simulation Engine](https://github.com/NREL/alfalfa/wiki/Choosing-a-Simulation-Engine) 
 
-## Related Repos
-- [Alfalfa Client](https://github.com/NREL/alfalfa-client)
-- [Alfalfa Notebooks](https://github.com/NREL/alfalfa-notebooks)
-- [Alfalfa BACnet Bridge](https://github.com/nrel/alfalfa-bacnet-bridge)
