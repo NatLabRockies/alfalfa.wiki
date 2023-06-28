@@ -9,13 +9,9 @@
 
 ## Alfalfa Deployment
 
-### Guides
 - [How to Deploy with `docker-compose`](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-compose)
 - [How to Deploy with Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-swarm)
 - [How to Deploy Historian](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-historian) 
-
-### Explanation
-- [General Deployment Considerations](https://github.com/NREL/alfalfa/wiki/Deployment#general-deployment-considerations)
 
 ***
 
