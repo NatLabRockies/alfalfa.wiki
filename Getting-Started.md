@@ -40,8 +40,8 @@ This documentation is organized according to the [Diataxis Framework](https://di
 - **Reference:** Provide technical information on a specific topic or part of software, may link to how-to guides, explanation, and tutorials as necessary
 
 Further, documents across these types are split into categories which generally follow the workflow one will follow when setting up a new project, including: 
-- Model Configuration
 - Alfalfa Deployment
+- Model Configuration
 - Alfalfa Interaction
 - Development
 
