@@ -4,6 +4,7 @@
   - [Getting an Alfalfa Instance](https://github.com/NREL/alfalfa/wiki#getting-an-alfalfa-instance)
   - [Running Your First Model](https://github.com/NREL/alfalfa/wiki#running-your-first-model)
 - [Documentation Overview](https://github.com/NREL/alfalfa/wiki#documentation-overview)
+
 ***
 
 ## Alfalfa Deployment
@@ -18,7 +19,7 @@
 
 ***
 
-## Model Configuration Documentation
+## Model Configuration
 
 ### Openstudio
 #### Tutorials
@@ -43,7 +44,7 @@
 
 ***
 
-## Alfalfa Interaction Documentation
+## Alfalfa Interaction
 
 ### Tutorials
 - [Getting Started with Uploading and Running a Model in Python](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-Python)
@@ -67,7 +68,7 @@
 
 ***
 
-## Alfalfa Development Documentation
+## Alfalfa Development
 
 ### Guides
 - [How to Set Up a Development Environment](https://github.com/NREL/alfalfa/wiki/Development#how-to-set-up-a-development-environment) 
@@ -77,7 +78,7 @@
 
 *** 
 
-## General Documentation
+## General
 ### Reference
 - [Alfalfa Dependency Version Matrix](https://github.com/NREL/alfalfa/wiki/Alfalfa-Dependency-Version-Matrix)
 - [Projects Which Have Used Alfalfa]()
