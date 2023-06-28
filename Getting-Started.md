@@ -67,11 +67,9 @@ These categories and the documents within will be outlined in the following sect
 ### Modelica
 
 **Guides:**
-(How to Configure a Modelica Model)[https://github.com/NREL/alfalfa/wiki/How-to-Configure-a-Modelica-Model]
+[How to Configure a Modelica Model](https://github.com/NREL/alfalfa/wiki/How-to-Configure-a-Modelica-Model)
 
 ## Alfalfa Deployment Documentation
-**Tutorials:**
-
 **Guides:**
 [How to Deploy with `docker-compose`](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-compose) |
 [How to Deploy with Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-swarm) |
