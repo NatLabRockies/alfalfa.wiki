@@ -54,7 +54,7 @@ These categories and the documents within will be outlined in the following sect
 [How to Deploy Historian](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-historian) 
 
 **Explanation:**
-(General Deployment Considerations)[https://github.com/NREL/alfalfa/wiki/Deployment#general-deployment-considerations]
+[General Deployment Considerations](https://github.com/NREL/alfalfa/wiki/Deployment#general-deployment-considerations)
 ## Model Configuration Documentation
 ### Openstudio
 **Tutorials:**
