@@ -1,6 +1,6 @@
 This tutorial will lead you through the process of creating an actuator which you can control through Alfalfa.
 
-**Note: This tutorial assumes you have already completed [Creating Inputs and Outputs using an EnergyPlus Measure](https://github.com/NREL/alfalfa/wiki/Creating-Inputs-and-Outputs-using-an-EnergyPlus-Measure)**
+**Note: This tutorial assumes you have already completed [Getting Started with EnergyPlus Measures Part 1: Creating Inputs and Outputs](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-EnergyPlus-Measures-Part-1:-Creating-Inputs-and-Outputs)**
 
 ### 1. Creating an Actuator
 As in the previous tutorial code will be inserted into the `run(...)` method. The below code will create an actuator which controls the outdoor air temperature of the model.
