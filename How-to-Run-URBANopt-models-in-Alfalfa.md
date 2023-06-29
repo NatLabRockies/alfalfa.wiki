@@ -12,9 +12,7 @@ The script can take OpenStudio models and the weather file from an URBANopt simu
 
 - **weather folder** : This contains the .epw weather file that is used in the URBANopt simulation. 
 
-- **workflow.osw file** : The OpenStudio workflow file is used as a model input for OpenStudio, and follows a standard structure as described in [Required Structure of OpenStudio Workflow](https://github.com/NREL/alfalfa/wiki/Required-Structure-of-OpenStudio-Workflow)
-
-    The script generates this workflow file and adds folder paths as specified by the user.
+- **workflow.osw file** : The OpenStudio workflow file is used as a model input for OpenStudio, and follows a standard structure as described in [Required Structure of OpenStudio Workflow](https://github.com/NREL/alfalfa/wiki/Required-Structure-of-OpenStudio-Workflow). The script generates this workflow file and adds folder paths as specified by the user.
     The following values are added by the user to define the folder paths:  
     - `uo_folder` : URBANopt Scenario Directory
     - `weather`: Weather file name used in the URBANopt project
