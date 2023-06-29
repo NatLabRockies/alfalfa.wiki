@@ -34,4 +34,4 @@ The .osw file is a JSON file format which describes the files contained in the a
 }
 ```
 
-Any other measures required for your model may be included under the "steps" entry. 
+Any measures required for your model should be placed in other folders and the folder name included under the "steps" entry. 
