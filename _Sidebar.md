@@ -26,7 +26,7 @@
 - [How to Configure an OpenStudio Model](https://github.com/NREL/alfalfa/wiki/How-to-Configure-an-OpenStudio-Model)
 - [How to Configure Measures for Use with Alfalfa Ruby Gem](https://github.com/NREL/alfalfa/wiki/How-to-Configure-Measures-for-Use-with-Alfalfa-Ruby-Gem#installing-the-alfalfa-ruby-gem)
 - [How to Create Inputs and Outputs With Measures](https://github.com/NREL/alfalfa/wiki/How-to-Create-Inputs-and-Outputs-With-Measures) 
-- [How to Run URBANopt models in Alfalfa](https://github.com/NREL/alfalfa/wiki/How-to-Run-URBANopt-models-in-Alfalfa)
+- [How to Run URBANopt Models in Alfalfa](https://github.com/NREL/alfalfa/wiki/How-to-Run-URBANopt-Models-in-Alfalfa)
 - [How to Integrate Python based Electric Vehicle Models with OpenStudio Workflows](https://github.com/NREL/alfalfa/wiki/How-to-Integrate-Python-based-Electric-Vehicle-Models-with-OpenStudio-Workflows)
 - [How to Locally Test OpenStudio Models](https://github.com/NREL/alfalfa/wiki/How-to-Locally-Test-OpenStudio-Models)
 
