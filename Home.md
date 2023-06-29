@@ -62,13 +62,17 @@ These documents walk a user through the process of configuring a simulation mode
 
 ### Openstudio
 **Tutorials:**
-[Getting Started With Alfalfa Measures](https://github.com/NREL/alfalfa/wiki/Getting-Started-With-Alfalfa-Measures)
+[Getting Started with Model Measures Part 1: Creating Inputs and Outputs](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Model-Measures-Part-1:-Creating-Inputs-and-Outputs) |
+[Getting Started with Model Measures Part 2: Creating Actuators](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Model-Measures-Part-2:-Creating-Actuators) |
+[Getting Started with EnergyPlus Measures Part 1: Creating Inputs and Outputs](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-EnergyPlus-Measures-Part-1:-Creating-Inputs-and-Outputs) |
+[Getting Started with EnergyPlus Measures Part 2: Creating Actuators](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-EnergyPlus-Measures-Part-2:-Creating-Actuators) 
 
 **Guides:**
 [How to Configure an OpenStudio Model](https://github.com/NREL/alfalfa/wiki/How-to-Configure-an-OpenStudio-Model) |
+[How to Configure Measures for Use with Alfalfa Ruby Gem](https://github.com/NREL/alfalfa/wiki/How-to-Configure-Measures-for-Use-with-Alfalfa-Ruby-Gem#installing-the-alfalfa-ruby-gem) |
 [How to Create Inputs and Outputs With Measures](https://github.com/NREL/alfalfa/wiki/How-to-Create-Inputs-and-Outputs-With-Measures) |
 [How to Run URBANopt models in Alfalfa](https://github.com/NREL/alfalfa/wiki/How-to-Run-URBANopt-models-in-Alfalfa) |
-[How to Model Electric Vehicles with OpenStudio](https://github.com/NREL/alfalfa/wiki/How-to-Model-Electric-Vehicles-with-OpenStudio) |
+[How to Integrate Python based Electric Vehicle Models with OpenStudio Workflows](https://github.com/NREL/alfalfa/wiki/How-to-Integrate-Python-based-Electric-Vehicle-Models-with-OpenStudio-Workflows) |
 [How to Locally Test OpenStudio Models](https://github.com/NREL/alfalfa/wiki/How-to-Locally-Test-OpenStudio-Models)
 
 **Reference:**
@@ -85,8 +89,8 @@ These documents walk a user through the process of configuring a simulation mode
 These documents guide a user through the process of uploading a model to an Alfalfa instance and interactively running simulations with these models. 
 
 **Tutorials:**
-[Getting Started with Uploading and Running a Model in Python](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-Python) |
-[Getting Started with Uploading and Running a Model in UI](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-in-UI)
+[Getting Started with Uploading and Running a Model Using Python](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-Using-Python) |
+[Getting Started with Uploading and Running a Model Using the UI](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Uploading-and-Running-a-Model-Using-the-UI)
 
 **Guides:**
 [How to Install Alfalfa Client](https://github.com/NREL/alfalfa/wiki/How-to-Install-Alfalfa-Client) |
@@ -97,7 +101,7 @@ These documents guide a user through the process of uploading a model to an Alfa
 [How to Troubleshoot Models](https://github.com/NREL/alfalfa/wiki/How-to-Troubleshoot-Models) 
 
 **Reference:**
-[Statuses](https://github.com/NREL/alfalfa/wiki/Statuses) |
+[Run and Job Statuses](https://github.com/NREL/alfalfa/wiki/Run-and-Job-Statuses) |
 [Simulation Clock Advancement Modes](https://github.com/NREL/alfalfa/wiki/Simulation-Clock-Advancement-Modes) |
 [Alfalfa Client Code Documentation](https://nrel.github.io/alfalfa-client/)
 
