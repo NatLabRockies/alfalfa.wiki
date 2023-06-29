@@ -4,7 +4,7 @@ This workflow can be accessed using the `urbanopt_to_alfalfa` script found [here
 
 Prior to running the script, Alfalfa Client must be installed as described in [How to Install Alfalfa Client](https://github.com/NREL/alfalfa/wiki/How-to-Install-Alfalfa-Client). The Alfalfa host client url must also be defined.
 
-The script can take OpenStudio models and the weather file from an URBANopt simulation and generate the OpenStudio model setup required for Alfalfa. This OpenStudio model setup is further described [here](https://github.com/NREL/alfalfa/wiki/OpenStudio-Model-Setup), and consists of the following folders: 
+The script can take OpenStudio models and the weather file from an URBANopt simulation and generate the OpenStudio model setup required for Alfalfa. This OpenStudio model setup consists of the following folders: 
 
 - **measures folder** : This contains OpenStudio measures that are to be run in Alfalfa. Each OpenStudio measure has a measure folder containing the measure.rb and measure.xml file.
 
