@@ -1,7 +1,7 @@
 This tutorial will lead you through the process of creating a measure which creates an output that reads the electricity consumption of the heating coils in the model as well as an input which reports its value.
 
 ### 1. Set up
-If you are going to be testing your measure locally it is recommended that you follow the [Alfalfa ruby gem installation instructions](https://github.com/NREL/alfalfa/wiki/Getting-Started-With-Alfalfa-Measures#installing-the-alfalfa-ruby-gem). 
+If you are going to be testing your measure locally it is recommended that you follow the [Alfalfa ruby gem installation instructions](https://github.com/NREL/alfalfa/wiki/How-to-Configure-Measures-for-Use-with-Alfalfa-Ruby-Gem#installing-the-alfalfa-ruby-gem). 
 
 For the purpose of this tutorial a model folder has been prepared, available for download [here](https://github.com/NREL/alfalfa/files/11887524/point_demo.zip). Download the zip file and move it to a folder to work on. You should see within the `measures` folder two folders, for this tutorial we will be working within the `example_model_measure` folder.
 
