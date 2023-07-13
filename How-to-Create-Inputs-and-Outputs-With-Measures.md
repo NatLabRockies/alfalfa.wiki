@@ -1,4 +1,4 @@
-This guide provides guidance on creating inputs and outputs using measures. This guide builds on the information in [Getting Started With Alfalfa Measures](https://github.com/NREL/alfalfa/wiki/Getting-Started-With-Alfalfa-Measures).
+This guide provides guidance on creating inputs and outputs using measures. This guide builds on the information in Getting Started With Alfalfa Measures [Part 1](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Model-Measures-Part-1:-Creating-Inputs-and-Outputs) and [Part 2](https://github.com/NREL/alfalfa/wiki/Getting-Started-with-Model-Measures-Part-2:-Creating-Actuators).
 
 ## Creating an Output
 Output objects wrap lower level IDF Objects and provide an interface for extended functions: display names, units, associated zones, etc.
