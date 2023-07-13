@@ -27,6 +27,7 @@
 - [How to Configure Measures for Use with Alfalfa Ruby Gem](https://github.com/NREL/alfalfa/wiki/How-to-Configure-Measures-for-Use-with-Alfalfa-Ruby-Gem#installing-the-alfalfa-ruby-gem)
 - [How to Create Inputs and Outputs With Measures](https://github.com/NREL/alfalfa/wiki/How-to-Create-Inputs-and-Outputs-With-Measures) 
 - [How to Run URBANopt Output Models in Alfalfa](https://github.com/NREL/alfalfa/wiki/How-to-Run-URBANopt-Output-Models-in-Alfalfa)
+- [How to Migrate EnergyPlus Python Plugins](https://github.com/NREL/alfalfa/wiki/How-to-Migrate-EnergyPlus-Python-Plugins)
 - [How to Integrate Python based Electric Vehicle Models with OpenStudio Workflows](https://github.com/NREL/alfalfa/wiki/How-to-Integrate-Python-based-Electric-Vehicle-Models-with-OpenStudio-Workflows)
 - [How to Locally Test OpenStudio Models](https://github.com/NREL/alfalfa/wiki/How-to-Locally-Test-OpenStudio-Models)
 
