@@ -23,7 +23,7 @@ For project workflows that leverage Alfalfa, the entire model, including modelin
 ## Getting an Alfalfa Instance
 Alfalfa is a web service that must be deployed onto a server before models can be uploaded and interacted with. 
 ### Internal NREL Users
-There are existing Alfalfa instances available to you if this supports your use case. Please refer to the CBRI user guide or contact Anya Petersen(anya.petersen@nrel.gov) or Tobias Shapinsky(tobias.shapinsky@nrel.gov) for access instructions.
+There are existing Alfalfa instances available to you if this supports your use case. Please refer to the [CBRI](https://www.nrel.gov/buildings/infrastructure.html) user guide or contact Anya Petersen(anya.petersen@nrel.gov) or Tobias Shapinsky(tobias.shapinsky@nrel.gov) for access instructions.
 
 ### External Users
 If you do not have access to an existing Alfalfa instance, or require a standalone deployment for your use case, refer to the [deployment guide](https://github.com/NREL/alfalfa/wiki/Deployment) for instructions to deploy via docker-compose, Docker Swarm, or Kubernetes.
