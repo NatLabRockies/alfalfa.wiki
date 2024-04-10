@@ -7,7 +7,7 @@
 
 ***
 
-## Alfalfa Deployment
+## [Alfalfa Deployment](https://github.com/NREL/alfalfa/wiki/Deployment)
 
 - [How to Deploy with `docker-compose`](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-compose)
 - [How to Deploy with Docker Swarm](https://github.com/NREL/alfalfa/wiki/Deployment#how-to-deploy-with-docker-swarm)
