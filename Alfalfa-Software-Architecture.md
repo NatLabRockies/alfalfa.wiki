@@ -14,4 +14,5 @@ flowchart LR
     end
     G[Alfalfa BACnet Bridge] <--> B
     H[Third Party API Compatible Tool] <--> B
+    I[Alfalfa Bridge to Distribution Grid Model] <--> B
 ```
