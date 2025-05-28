@@ -53,7 +53,7 @@ In order to test that a measure is working properly without uploading to Alfalfa
 
 It is recommended to run with the `-m` flag to only run the measures.
 ```
-openstudio --gem_path <path_to_gems> run -m
+openstudio -I <path_to_alfalfa_gem> run -m
 ```
 
 If this runs correctly you should find a `report_outputs.json` file within the `*_example_ep_measure` folder in the `run` folder. In this file you should see several entries which look something like the example below.
